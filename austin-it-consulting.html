@@ -5,7 +5,6 @@
 <!-- Google tag (gtag.js) -->
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-XECZEMWSLH"></script>
 <script>
-    // Developer Opt-Out: Visit szglabs.com/?optout=1 to disable tracking on this device
     if (window.location.search.indexOf('optout=1') !== -1) {
       localStorage.setItem('szg_ga_optout', 'true');
       alert('SZG Labs Developer Mode: Google Analytics disabled for this device/browser.');
@@ -42,25 +41,27 @@
 
 <link href="assets/img/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon"/>
-<!-- High-Precision Modern Fonts -->
+<!-- Fonts -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <!-- Icons -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"/>
-<!-- V2 Stylesheet -->
-<link href="assets/css/v2.css?v=1.2" rel="stylesheet"/>
+<!-- Stylesheet -->
+<link href="assets/css/v2.css?v=3.0" rel="stylesheet"/>
 <!-- Calendly Widget -->
 <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet"/>
 <script async="" src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript"></script>
+<!-- 3D WebGL Engine + Interactive Controller -->
+<script defer="" src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script defer="" src="assets/js/scene3d.js?v=3.0"></script>
 <!-- Structured Data -->
 
 
-
-<title>Austin IT & AI Consulting | SZG Labs</title>
+<title>Austin IT &amp; AI Consulting | SZG Labs</title>
   <meta content="Regional senior engineers delivering AI systems integration, ERP implementation, cloud architecture, and data pipelines for Austin businesses." name="description"/>
   <meta content="Austin IT consulting, Austin AI consulting, systems integration Austin, ERP implementation, cloud architecture, tech consulting, AWS, LLM integration" name="keywords"/>
-  <meta content="Austin IT & AI Consulting | Senior Systems Integration | SZG Labs" property="og:title"/>
+  <meta content="Austin IT &amp; AI Consulting | Senior Systems Integration | SZG Labs" property="og:title"/>
   <meta content="Regional senior engineers delivering AI systems integration, ERP implementation, cloud architecture, and data pipelines for Austin businesses." property="og:description"/>
   <meta content="website" property="og:type"/>
   <meta content="https://szglabs.com/assets/img/social-image.png" property="og:image"/>
@@ -69,7 +70,7 @@
   <meta content="630" property="og:image:height"/>
   <meta content="https://szglabs.com/austin-it-consulting.html" property="og:url"/>
   <meta content="summary_large_image" name="twitter:card"/>
-  <meta content="Austin IT & AI Consulting | Senior Systems Integration | SZG Labs" name="twitter:title"/>
+  <meta content="Austin IT &amp; AI Consulting | Senior Systems Integration | SZG Labs" name="twitter:title"/>
   <meta content="Regional senior engineers delivering AI systems integration, ERP implementation, cloud architecture, and data pipelines for Austin businesses." name="twitter:description"/>
   <meta content="https://szglabs.com/assets/img/social-image.png" name="twitter:image"/>
   <link href="https://szglabs.com/austin-it-consulting.html" rel="canonical"/>
@@ -134,15 +135,15 @@
 <img alt="SZG Labs" class="v2-brand-logo" src="assets/img/logo.svg"/>
 </a>
 <ul class="v2-nav-links">
-<li><a href="#architecture">Architecture</a></li>
-<li><a href="#capabilities">Capabilities</a></li>
-<li><a href="#model">Model</a></li>
-<li><a href="#framework">Process</a></li>
-<li><a href="#faq">FAQ</a></li>
+<li><a href="#results">Results</a></li>
+<li><a href="#capabilities">What We Fix</a></li>
+<li><a href="#founder">Principal</a></li>
+<li><a href="#pricing">Pricing</a></li>
+<li><a href="#quick-contact">Quick Check</a></li>
 </ul>
 <div style="display: flex; align-items: center; gap: 1rem;">
-<a class="btn-v2-nav" href="#" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/szglabs-sales/30min'}); return false;">
-<span>Book Consultation</span>
+<a class="btn-v2-nav" href="#" onclick="return window.szgOpenCalendly('header');">
+<span>Free 30-Min Check</span>
 <i class="bi bi-arrow-right-short" style="font-size: 1.1rem;"></i>
 </a>
 <button aria-label="Toggle navigation" class="mobile-menu-toggle">
@@ -152,169 +153,116 @@
 </div>
 </div>
 </header>
-<!-- Hero Section -->
-<section class="v2-hero">
+<!-- Hero Section with Live 3D WebGL Architectural Backdrop -->
+<section class="v2-hero hero-3d-wrap">
+<canvas aria-hidden="true" id="szg-hero-3d"></canvas>
 <div class="v2-container">
 <div class="v2-hero-content">
 <div class="badge-live-pill">
 <span class="pulse-dot"></span>
-<span>AUTONOMOUS ENTERPRISE ARCHITECTURE</span>
+<span>LAS VEGAS &amp; NATIONWIDE • SENIOR ERP, EDI &amp; AI ENGINEERING</span>
 </div>
-<h1 class="v2-hero-title"><span class="gradient-text">IT & AI Consulting for </span><br/><span class="gradient-accent">Austin Businesses</span></h1>
+<h1 class="v2-hero-title"><span class="gradient-text">IT &amp; AI Consulting for </span><br/><span class="gradient-accent">Austin Businesses</span></h1>
 <p class="v2-hero-subtitle">SZG Labs delivers specialized technology consulting to hospitality, retail, logistics, and growing enterprises across the Austin metro - with deep senior expertise in AI systems integration, ERP implementations, systems connectivity, and AWS cloud architecture.</p>
 <div class="v2-hero-cta-group">
-<a class="btn-v2-primary" href="#" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/szglabs-sales/30min'}); return false;" style="padding: 0.8rem 1.75rem; font-size: 1rem;">
-<span>Schedule Architecture Review</span>
+<a class="btn-v2-primary" href="#" onclick="return window.szgOpenCalendly('hero');" style="padding: 0.9rem 1.85rem; font-size: 1rem;">
+<span>Book Free 30-Min ERP Health Check</span>
 <i class="bi bi-calendar3"></i>
 </a>
-<a class="btn-v2-secondary" href="#architecture" style="padding: 0.8rem 1.75rem; font-size: 1rem;">
-<span>View Live Swarm Blueprint</span>
-<i class="bi bi-cpu"></i>
+<a class="btn-v2-secondary" href="#results" style="padding: 0.9rem 1.75rem; font-size: 1rem;">
+<span>See Real Client Results</span>
+<i class="bi bi-arrow-down-right"></i>
 </a>
 </div>
-<div class="trust-bar">
-<div class="trust-item">
+<div class="hero-micro-proof">
+<i class="bi bi-chat-left-text" style="color: var(--accent-cyan);"></i>
+<span>Not ready for a call? <a href="#quick-contact">Take the 60-second ERP check or send a quick note below.</a></span>
+</div>
+<!-- Clean, Verifiable Trust Bar -->
+<div class="trust-bar" style="margin-top: 2rem;">
+<a class="trust-item" href="https://clutch.co/profile/szg-labs" rel="noopener" target="_blank">
 <i class="bi bi-star-fill trust-star"></i>
-<span><strong>Verified on Clutch</strong> (5.0 ★)</span>
-</div>
-<div class="trust-item">
+<span><strong>Clutch Verified</strong> (5.0 Profile)</span>
+</a>
+<a class="trust-item" href="https://www.bbb.org/us/nv/las-vegas/profile/software-consultants/szg-labs-llc-1086-90095084" rel="noopener" target="_blank">
 <i class="bi bi-shield-check" style="color: var(--accent-emerald);"></i>
-<span><strong>Trustpilot Verified</strong> Partner</span>
-</div>
+<span><strong>BBB Accredited</strong> Business</span>
+</a>
 <div class="trust-item">
 <i class="bi bi-person-check" style="color: var(--accent-cyan);"></i>
-<span><strong>100% US Senior Engineers</strong></span>
+<span><strong>10+ Years</strong> Senior US Engineering</span>
 </div>
 <div class="trust-item">
 <i class="bi bi-geo-alt" style="color: var(--accent-violet);"></i>
-<span><strong>Las Vegas, NV</strong> Global HQ</span>
+<span><strong>Las Vegas, NV</strong> (On-Site &amp; Remote US)</span>
 </div>
 </div>
-        <div class="media-trust-bar">
-          <span class="media-trust-label">As Featured On & Syndicated Via</span>
-          <div class="media-badges-group">
-            <a href="https://www.einpresswire.com/article/948618913/szg-labs-deploys-senior-engineered-agentic-ai-swarms-to-automate-enterprise-workflows-and-modernize-erp-systems?n=2" target="_blank" rel="noopener" class="media-badge-pill" title="Associated Press Placement">
-              <span class="media-dot"></span>
-              <strong>AP News</strong>
-            </a>
-            <a href="https://www.einpresswire.com/report/KdlIbCiQTrl0S7zK?n=2" target="_blank" rel="noopener" class="media-badge-pill" title="Google News Distribution">
-              <span class="media-dot"></span>
-              <strong>Google News</strong>
-            </a>
-            <a href="https://www.einpresswire.com/report/KdlIbCiQTrl0S7zK?n=2" target="_blank" rel="noopener" class="media-badge-pill" title="Nexstar Media Group Broadcast Affiliates (FOX, ABC, CBS, NBC)">
-              <span class="media-dot"></span>
-              <strong>FOX &bull; ABC &bull; CBS &bull; NBC</strong>
-            </a>
-            <a href="https://www.einpresswire.com/report/KdlIbCiQTrl0S7zK?n=2" target="_blank" rel="noopener" class="media-badge-pill" title="Enterprise Financial & Research Terminals">
-              <span class="media-dot"></span>
-              <strong>Bloomberg Terminals</strong>
-            </a>
-            <a href="https://www.einpresswire.com/article/948618913/szg-labs-deploys-senior-engineered-agentic-ai-swarms-to-automate-enterprise-workflows-and-modernize-erp-systems?n=2" target="_blank" rel="noopener" class="media-badge-pill" title="Global Newswire Syndication">
-              <span class="media-dot"></span>
-              <strong>EIN Presswire</strong>
-            </a>
-          </div>
-        </div>
-      </div>
-<!-- Agent Swarm Interactive Schematic (Replaces the Cartoon Clip Art) -->
-<div class="swarm-schematic-card" id="architecture">
-<div class="swarm-card-header">
-<div class="window-dots">
-<span class="window-dot red"></span>
-<span class="window-dot yellow"></span>
-<span class="window-dot green"></span>
 </div>
-<div>SZG_AGENT_SWARM_RUNTIME // PIPELINE: ENTERPRISE-OPS-ORCHESTRATION</div>
-<div style="color: var(--accent-emerald); display: flex; align-items: center; gap: 0.35rem;">
-<span class="pulse-dot"></span> LIVE TTY
-          </div>
+<!-- Interactive 3D Business Operations Showcase -->
+<div class="ops-3d-shell" id="architecture">
+<div class="ops-3d-topbar">
+<div aria-label="Operational Workflows" class="ops-tabs" role="tablist">
+<button aria-selected="true" class="ops-tab-btn active" data-workflow-tab="edi" role="tab" type="button">
+<i class="bi bi-arrow-left-right"></i> Wholesale &amp; Retail EDI
+            </button>
+<button aria-selected="false" class="ops-tab-btn" data-workflow-tab="rescue" role="tab" type="button">
+<i class="bi bi-wrench-adjustable"></i> Odoo ERP Rescue
+            </button>
+<button aria-selected="false" class="ops-tab-btn" data-workflow-tab="ai" role="tab" type="button">
+<i class="bi bi-cpu"></i> AI Order &amp; Ops Automation
+            </button>
 </div>
-<div class="swarm-live-canvas">
-<!-- Col 1: Chat Interfaces (Human-in-the-Loop) -->
-<div class="swarm-column">
-<div class="swarm-column-label">Your Workspace</div>
-<div class="schematic-node active-pulse">
+<div class="ops-badge-live">
+<span class="pulse-dot"></span>
+<span id="ops-stage-badge">ZERO MANUAL PO KEYING</span>
+</div>
+</div>
+<div class="ops-3d-stage" id="ops-3d-stage">
+<div class="ops-3d-node tilt-3d">
 <div class="node-header">
-<span class="node-tag">CHAT.01</span>
-<span class="node-status">ACTIVE</span>
+<span class="node-tag">INPUT</span>
+<span class="node-status">AUTOMATED</span>
 </div>
-<div class="node-title">Microsoft Teams</div>
-<div class="node-desc">Direct chat interface with your AI employees</div>
+<div class="node-title" style="font-size: 1.05rem;">Retailer POs &amp; Portals</div>
+<div class="node-desc" style="font-size: 0.86rem; line-height: 1.5;">EDI 850 purchase orders, emailed PDFs, and Shopify/B2B orders captured automatically.</div>
 </div>
-<div class="schematic-node">
-<div class="node-header">
-<span class="node-tag">CHAT.02</span>
-<span class="node-status">MONITORING</span>
-</div>
-<div class="node-title">Slack & Email</div>
-<div class="node-desc">Approve tasks, delegate work, get notified</div>
-</div>
-</div>
-<!-- Connector 1 -->
 <div class="schematic-connector">
-<span>DELEGATE</span>
+<span>SYNC</span>
 <div class="wire-line"></div>
 <i class="bi bi-chevron-right"></i>
 </div>
-<!-- Col 2: The Agentic Swarm Core -->
-<div class="swarm-column">
-<div class="swarm-column-label">AI Employee Swarm</div>
-<div class="swarm-core-box">
-<div class="core-badge">Autonomous Workforce</div>
-<div class="agent-roster">
-<div class="agent-row">
-<span class="agent-name"><i class="bi bi-headset" style="color: var(--accent-cyan);"></i> Triage Agent</span>
-<span class="agent-action">Intent Resolved</span>
+<div class="ops-3d-node featured tilt-3d">
+<div class="node-header">
+<span class="node-tag">CORE ERP</span>
+<span class="node-status">VERIFIED</span>
 </div>
-<div class="agent-row" style="border-color: rgba(56, 189, 248, 0.4); background: rgba(56, 189, 248, 0.05);">
-<span class="agent-name"><i class="bi bi-file-earmark-text" style="color: var(--accent-cyan);"></i> Data Entry Agent</span>
-<span class="agent-action" style="color: var(--accent-emerald);"><i class="bi bi-check2"></i> 100% Extracted</span>
+<div class="node-title" style="font-size: 1.05rem;">Odoo Inventory &amp; Pricing</div>
+<div class="node-desc" style="font-size: 0.86rem; line-height: 1.5;">Validates SKUs, customer pricing, warehouse stock, and creates sales orders without typos.</div>
 </div>
-<div class="agent-row">
-<span class="agent-name"><i class="bi bi-braces-asterisk" style="color: var(--accent-violet);"></i> Systems Agent</span>
-<span class="agent-action">Executing Task...</span>
-</div>
-</div>
-</div>
-</div>
-<!-- Connector 2 -->
 <div class="schematic-connector">
-<span>OPERATE</span>
+<span>SHIP &amp; BILL</span>
 <div class="wire-line"></div>
 <i class="bi bi-chevron-right"></i>
 </div>
-<!-- Col 3: Business Systems -->
-<div class="swarm-column">
-<div class="swarm-column-label">Business Tools</div>
-<div class="schematic-node">
+<div class="ops-3d-node tilt-3d">
 <div class="node-header">
-<span class="node-tag">SYS.01</span>
-<span class="node-status">SYNCHRONIZED</span>
+<span class="node-tag">FULFILLMENT</span>
+<span class="node-status">SYNCED</span>
 </div>
-<div class="node-title">CRM & ERP Data</div>
-<div class="node-desc">Odoo, Salesforce, HubSpot, QuickBooks</div>
-</div>
-<div class="schematic-node">
-<div class="node-header">
-<span class="node-tag">SYS.02</span>
-<span class="node-status">INDEXED</span>
-</div>
-<div class="node-title">Cloud Infra & Docs</div>
-<div class="node-desc">AWS, Sharepoint, Google Workspace</div>
+<div class="node-title" style="font-size: 1.05rem;">Warehouse, ASN &amp; Invoice</div>
+<div class="node-desc" style="font-size: 0.86rem; line-height: 1.5;">Pushes picks to ShipStation/3PL, fires EDI 856 ASNs and 810 invoices to prevent chargebacks.</div>
 </div>
 </div>
+<div class="ops-3d-footer">
+<div>
+<strong>Proven Outcome:</strong>
+<span id="ops-stage-metric">Real benchmark: 300+ retail purchase orders/month processed automatically across 6 EDI trading partners.</span>
 </div>
-<div class="swarm-terminal-ticker">
-<div class="ticker-content">
-<span class="ticker-badge">SWARM STATUS: ONLINE</span>
-<span>Last cycle: Received request via Teams, updated CRM, processed invoice in ERP, and replied to user.</span>
-</div>
-<div class="mono-tag" style="color: var(--text-dim);">Latency: 1.2s</div>
+<a href="#quick-contact" style="color: var(--accent-cyan); font-weight: 600; white-space: nowrap;">Map your workflow <i class="bi bi-arrow-right"></i></a>
 </div>
 </div>
 </div>
-</section>
-<section class="v2-section" id="local-advantage" style="padding-top: 2rem; padding-bottom: 2rem;">
+</section><section class="v2-section" id="local-advantage" style="padding-top: 2rem; padding-bottom: 2rem;">
 <div class="v2-container">
 <div class="v2-content-card" style="padding: 2.5rem; text-align: left;">
 <h3 style="color: var(--accent-cyan); font-family: var(--font-mono); font-size: 0.9rem; text-transform: uppercase; margin-bottom: 1rem;">The SZG Labs Advantage in Austin</h3>
@@ -325,95 +273,238 @@
 </div>
 </div>
 </section>
-
-<!-- Capabilities Bento Grid -->
-<section class="v2-section" id="capabilities">
+<!-- Proven Client Results (Real Anonymized Case Studies) -->
+<section class="v2-section" id="results">
 <div class="v2-container">
 <div class="section-head">
-<span class="mono-tag section-tag">Core Competencies</span>
-<h2 class="section-title">Engineered to Replace Operational Chaos</h2>
-<p class="section-subtitle">We offer custom engineering services to enable your business to be highly automated, deploying an agent swarm tailored to your specific operations.</p>
+<span class="mono-tag section-tag">Verified Track Record</span>
+<h2 class="section-title">Real Production Outcomes, Not Slides</h2>
+<p class="section-subtitle">Selected production engagements delivered by Principal Architect Christopher O'Neal across wholesale distribution, enterprise cloud, and Odoo ERP operations.</p>
+</div>
+<div class="results-grid">
+<!-- Case Study 1 -->
+<article class="result-card tilt-3d">
+<span class="result-metric-badge"><i class="bi bi-graph-up-arrow"></i> 300+ Retail POs/Mo Automated</span>
+<div class="result-client-type">Multi-Channel Eyewear Wholesaler</div>
+<h3 class="result-headline">Eliminated Manual Retail Order Keying &amp; Upgraded Odoo End-to-End</h3>
+<ul class="result-list">
+<li><strong>Problem:</strong> Inside sales keyed hundreds of retail POs by hand, Shopify and ShipStation drifted out of sync, and legacy Odoo modules blocked growth.</li>
+<li><strong>What We Built:</strong> Integrated 6 EDI trading partners (ANSI X12 850/855/856/810/997 via SPS Commerce &amp; TrueCommerce), automated Shopify-to-ShipStation fulfillment, migrated Odoo v17 to v19, and added a custom multi-user portal.</li>
+<li><strong>Result:</strong> 300+ monthly purchase orders flow straight to fulfillment without manual re-keying or EDI chargebacks.</li>
+</ul>
+</article>
+<!-- Case Study 2 -->
+<article class="result-card tilt-3d">
+<span class="result-metric-badge"><i class="bi bi-cash-stack"></i> $100,000+ Annual Cloud Savings</span>
+<div class="result-client-type">Las Vegas Enterprise Hospitality &amp; Data Platform</div>
+<h3 class="result-headline">Cut Cloud Waste &amp; Migrated Enterprise Data With Zero Loss</h3>
+<ul class="result-list">
+<li><strong>Problem:</strong> Sprawling multi-account AWS costs, risky manual deployments, and legacy Redshift bottlenecks slowing finance and engineering reporting.</li>
+<li><strong>What We Built:</strong> Standardized 7 AWS accounts across 8 environments with Terraform IaC, executed a zero-data-loss Redshift-to-Snowflake migration, hardened IAM security, and wired AI-assisted incident alerts into Microsoft Teams.</li>
+<li><strong>Result:</strong> Over $100,000/year in recurring infrastructure savings and repeatable zero-downtime releases.</li>
+</ul>
+</article>
+<!-- Case Study 3 -->
+<article class="result-card tilt-3d">
+<span class="result-metric-badge"><i class="bi bi-check2-circle"></i> 100% Data Parity On-Time</span>
+<div class="result-client-type">Regional Telecom / ISP Operations</div>
+<h3 class="result-headline">Rescued Stalled Odoo Migration &amp; Fixed Accounting/HR Defects</h3>
+<ul class="result-list">
+<li><strong>Problem:</strong> Critical production bugs in Odoo Accounting and HR threatened an upcoming platform cutover and risked month-end close disruption.</li>
+<li><strong>What We Built:</strong> Full environment forensic audit, custom module conflict resolution, schema gap analysis, and dry-run staging verification prior to production handoff.</li>
+<li><strong>Result:</strong> Delivered clean stakeholder sign-off on time and within fixed contract budget with zero data integrity issues.</li>
+</ul>
+</article>
+</div>
+</div>
+</section>
+<!-- Capabilities: Owner Outcomes -->
+<section class="v2-section" id="capabilities" style="padding-top: 2rem;">
+<div class="v2-container">
+<div class="section-head">
+<span class="mono-tag section-tag">What We Fix</span>
+<h2 class="section-title">Practical Engineering Built for Operations Leaders</h2>
+<p class="section-subtitle">No buzzwords. We fix the four technical bottlenecks that quietly bleed payroll, margin, and management hours in growing businesses.</p>
 </div>
 <div class="bento-grid">
-<!-- Bento 1: Agentic AI Swarms (Large 8-col) -->
-<div class="bento-card col-8">
-<div>
-<div class="card-icon-box">
-<i class="bi bi-robot"></i>
-</div>
-<h3 class="card-title">Agentic AI Swarms & Workflow Automation</h3>
-<p class="card-desc">
-              We offer custom engineering services to enable your enterprise to be highly automated. We build and integrate an agent swarm tailored precisely to your operational workflows, seamlessly replacing repetitive manual data entry, cross-system reconciliation, and document routing. Your team stays in control while the swarm executes multi-system transactions 24/7/365 without fatigue or errors.
-            </p>
-</div>
-</div>
-<!-- Bento 2: Odoo ERP (4-col) -->
-<div class="bento-card col-4">
+<div class="bento-card col-6 tilt-3d">
 <div>
 <div class="card-icon-box violet">
 <i class="bi bi-layers-half"></i>
 </div>
-<h3 class="card-title">Odoo ERP Architecture & Rescues</h3>
+<h3 class="card-title">Odoo ERP Rescues, Migrations &amp; Custom Modules</h3>
 <p class="card-desc">
-              Full-lifecycle Odoo ERP implementations, complex data migrations, and emergency rescue engagements. We untangle corrupted data models, custom module conflicts, and broken manufacturing workflows, setting a clean foundation for your custom agent swarms to operate on.
+              Untangle broken agency implementations, fix slow PostgreSQL views, resolve accounting and inventory discrepancies, and upgrade Odoo versions cleanly without stopping warehouse shipments.
             </p>
 </div>
+<div class="feature-pill-list">
+<span class="feature-pill">Odoo v14 - v19</span>
+<span class="feature-pill">Inventory &amp; MRP</span>
+<span class="feature-pill">Accounting Parity</span>
+<span class="feature-pill">Zero-Downtime Cutover</span>
 </div>
-<!-- Bento 3: Enterprise EDI (6-col) -->
-<div class="bento-card col-6">
+</div>
+<div class="bento-card col-6 tilt-3d">
 <div>
 <div class="card-icon-box emerald">
 <i class="bi bi-arrow-left-right"></i>
 </div>
-<h3 class="card-title">High-Throughput EDI & Data Pipelines</h3>
+<h3 class="card-title">EDI &amp; Order Pipelines That Stop Chargebacks</h3>
 <p class="card-desc">
-              Custom integration services for reliable data pipelines connecting your business to retail trading partners and 3PL networks. We architect the infrastructure to automate complex enterprise data exchanges directly into your core systems.
+              Connect major retail trading partners, Shopify, ShipStation, and 3PL warehouses directly to your ERP. Purchase orders key themselves in, ASNs fire on time, and invoices match automatically.
             </p>
 </div>
+<div class="feature-pill-list">
+<span class="feature-pill">EDI 850 / 855 / 856 / 810</span>
+<span class="feature-pill">SPS &amp; TrueCommerce</span>
+<span class="feature-pill">Shopify &amp; ShipStation</span>
 </div>
-<!-- Bento 4: DevOps & Cloud Infrastructure (6-col) -->
-<div class="bento-card col-6">
+</div>
+<div class="bento-card col-6 tilt-3d">
+<div>
+<div class="card-icon-box">
+<i class="bi bi-cpu"></i>
+</div>
+<h3 class="card-title">AI Workflow Automation With Human Guardrails</h3>
+<p class="card-desc">
+              Automate emailed PDF purchase orders, vendor bill matching, and exception alerts straight into Microsoft Teams or Slack. Built with deterministic validation so nothing posts to your books unverified.
+            </p>
+</div>
+<div class="feature-pill-list">
+<span class="feature-pill">PDF Order Intake</span>
+<span class="feature-pill">Teams &amp; Slack Approvals</span>
+<span class="feature-pill">Audit Logs</span>
+</div>
+</div>
+<div class="bento-card col-6 tilt-3d">
 <div>
 <div class="card-icon-box">
 <i class="bi bi-cloud-check"></i>
 </div>
-<h3 class="card-title">Cloud Infrastructure & DevOps Hardening</h3>
+<h3 class="card-title">Cloud Cost Reduction &amp; DevOps Hardening</h3>
 <p class="card-desc">
-              Production engineering on AWS, container orchestration, and Infrastructure-as-Code. We build continuous deployment pipelines, automated disaster recovery, and high-availability database replication.
+              Clean up runaway AWS/GCP bills, automate deployments and database backups, lock down IAM permissions, and give leadership reliable executive dashboards at month close.
             </p>
+</div>
+<div class="feature-pill-list">
+<span class="feature-pill">AWS &amp; GCP</span>
+<span class="feature-pill">Terraform IaC</span>
+<span class="feature-pill">Snowflake &amp; PostgreSQL</span>
 </div>
 </div>
 </div>
 </div>
 </section>
-<!-- The Engineering Guarantee & Differentiator -->
-<section class="v2-section" id="model" style="padding-top: 0;">
+<!-- Founder / Principal Architect Section (Human Trust & Accountability) -->
+<section class="v2-section" id="founder">
 <div class="v2-container">
-<div class="promise-banner">
+<div class="founder-card">
+<div class="founder-visual-panel">
+<div class="founder-monogram">CO</div>
 <div>
-<span class="mono-tag" style="color: var(--accent-cyan); margin-bottom: 0.5rem; display: block;">The Anti-Agency Standard</span>
-<h2 class="promise-title">100% Senior US Engineers. Zero Account Layers.</h2>
-<p class="promise-desc">
-            Traditional agencies pitch you with their executive team and quietly offshore your codebase to junior contractors. At SZG Labs, every architectural blueprint, data migration, and line of code is produced directly by senior practitioners who have scaled real production systems.
+<div style="font-family: var(--font-heading); font-weight: 800; font-size: 1.25rem; color: #fff;">Christopher O'Neal</div>
+<div style="font-size: 0.85rem; color: var(--accent-cyan); font-weight: 600;">Founder &amp; Principal Architect</div>
+<div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem;">Las Vegas, Nevada</div>
+</div>
+<div style="display: flex; gap: 0.6rem; margin-top: 0.35rem;">
+<a class="btn-v2-secondary" href="https://www.linkedin.com/company/szglabs" rel="noopener" style="padding: 0.4rem 0.75rem; font-size: 0.78rem;" target="_blank"><i class="bi bi-linkedin"></i> LinkedIn</a>
+<a class="btn-v2-secondary" href="https://github.com/szglabs" rel="noopener" style="padding: 0.4rem 0.75rem; font-size: 0.78rem;" target="_blank"><i class="bi bi-github"></i> GitHub</a>
+</div>
+</div>
+<div>
+<span class="mono-tag" style="color: var(--accent-cyan); display: block; margin-bottom: 0.5rem;">Who Actually Does the Work</span>
+<h2 style="font-size: clamp(1.65rem, 3vw, 2.25rem); margin-bottom: 1rem;">You Work Directly With the Principal Engineer. Never Handed Off to Juniors.</h2>
+<p style="color: var(--text-muted); font-size: 0.98rem; line-height: 1.7; margin-bottom: 1rem;">
+            Most ERP and software agencies put a senior salesperson on the kickoff call, then quietly hand your database and custom code to junior offshore contractors. When things break at month close, you sit in a ticket queue.
           </p>
+<p style="color: var(--text-muted); font-size: 0.98rem; line-height: 1.7;">
+            I founded SZG Labs in Las Vegas after 10 years building production ERP, data, cloud, and automation systems (including past engineering and analytics roles at Tesla, enterprise hospitality platforms, and multi-channel wholesale distributors). From our first 30-minute call through production launch, I inspect your system personally and stand behind every line of code.
+          </p>
+<div class="founder-creds">
+<span class="cred-pill"><i class="bi bi-mortarboard"></i> B.S. Mathematics (FIU)</span>
+<span class="cred-pill"><i class="bi bi-clock-history"></i> 10 Years Production Systems</span>
+<span class="cred-pill"><i class="bi bi-building-check"></i> Former Tesla Energy Analyst</span>
+<span class="cred-pill"><i class="bi bi-telephone"></i> Direct: +1 (702) 530-3654</span>
 </div>
-<div class="promise-stats">
-<div class="stat-item">
-<div class="stat-number">100%</div>
-<div class="stat-label">Senior Staffed (No Juniors)</div>
 </div>
-<div class="stat-item">
-<div class="stat-number">2–4 Mo</div>
-<div class="stat-label">Typical Full ROI Payback</div>
 </div>
-<div class="stat-item">
-<div class="stat-number">0 USD</div>
-<div class="stat-label">Hidden Fees or Hourly Overages (Fixed SOW)</div>
 </div>
-<div class="stat-item">
-<div class="stat-number">24/7</div>
-<div class="stat-label">Autonomous Agent Uptime</div>
+</section>
+<!-- Transparent Pricing Anchors & Fit Check -->
+<section class="v2-section" id="pricing" style="padding-top: 2rem;">
+<div class="v2-container">
+<div class="section-head">
+<span class="mono-tag section-tag">Transparent Pricing</span>
+<h2 class="section-title">Clear Fixed-Scope Anchors. Zero Surprise Overages.</h2>
+<p class="section-subtitle">Typical ERP agencies quote $80,000 to $150,000+ with open-ended hourly billing. Every SZG Labs project is milestone-gated in USD via Common Paper.</p>
 </div>
+<div class="pricing-grid">
+<div class="pricing-card tilt-3d">
+<span class="pricing-tier-tag">Step 1 • Audit</span>
+<h3 style="font-size: 1.15rem;">Forensic ERP Health Check</h3>
+<div class="pricing-amount">$1,500</div>
+<div class="pricing-sub">Fixed fee • Credited 100% to Phase 1</div>
+<ul class="pricing-features">
+<li><i class="bi bi-check2"></i> 1-week deep audit of Odoo, EDI, or cloud setup</li>
+<li><i class="bi bi-check2"></i> Written risk report &amp; prioritized 90-day fix plan</li>
+<li><i class="bi bi-check2"></i> Exact fixed quote before you commit to a build</li>
+</ul>
+</div>
+<div class="pricing-card featured tilt-3d">
+<span class="pricing-tier-tag">Most Popular • 2-4 Weeks</span>
+<h3 style="font-size: 1.15rem;">Automation or Rescue Sprint</h3>
+<div class="pricing-amount">$5k - $15k</div>
+<div class="pricing-sub">Fixed SOW • Fast operational ROI</div>
+<ul class="pricing-features">
+<li><i class="bi bi-check2"></i> Automate emailed PDF or retail EDI purchase orders</li>
+<li><i class="bi bi-check2"></i> Fix broken Odoo modules, syncs, or reporting</li>
+<li><i class="bi bi-check2"></i> Staging validation + zero-downtime cutover</li>
+</ul>
+</div>
+<div class="pricing-card tilt-3d">
+<span class="pricing-tier-tag">Full Initiative • 4-10 Weeks</span>
+<h3 style="font-size: 1.15rem;">Odoo Upgrade or Custom Build</h3>
+<div class="pricing-amount">$20k - $45k</div>
+<div class="pricing-sub">Milestone-gated • vs. $80k+ agency bids</div>
+<ul class="pricing-features">
+<li><i class="bi bi-check2"></i> Full multi-version Odoo upgrade with data parity</li>
+<li><i class="bi bi-check2"></i> Multi-partner EDI + WMS/Shopify integration</li>
+<li><i class="bi bi-check2"></i> Custom portals &amp; guardrailed AI workflows</li>
+</ul>
+</div>
+<div class="pricing-card tilt-3d">
+<span class="pricing-tier-tag">Ongoing Partner</span>
+<h3 style="font-size: 1.15rem;">Senior Principal Retainer</h3>
+<div class="pricing-amount">From $3.5k/mo</div>
+<div class="pricing-sub">Direct Slack/Teams &amp; priority backup</div>
+<ul class="pricing-features">
+<li><i class="bi bi-check2"></i> Local Nevada or remote senior engineering backup</li>
+<li><i class="bi bi-check2"></i> Proactive monitoring, patches &amp; new automations</li>
+<li><i class="bi bi-check2"></i> Cancelable with 30 days notice, no lock-in</li>
+</ul>
+</div>
+</div>
+<!-- Who This Is For / Not For -->
+<div class="fit-grid">
+<div class="fit-card good">
+<h3 style="font-size: 1.15rem; display: flex; align-items: center; gap: 0.5rem;">
+<i class="bi bi-check-circle-fill" style="color: var(--accent-emerald);"></i> Best Fit For SZG Labs
+          </h3>
+<ul class="fit-list">
+<li><i class="bi bi-check2" style="color: var(--accent-emerald);"></i> Wholesale, manufacturing, 3PL, or B2B operators doing $2M to $100M+ in revenue.</li>
+<li><i class="bi bi-check2" style="color: var(--accent-emerald);"></i> Teams burned by a slow Odoo partner or buried in manual order/invoice re-keying.</li>
+<li><i class="bi bi-check2" style="color: var(--accent-emerald);"></i> Owners and COOs who want straight answers, fixed milestones, and direct engineer access.</li>
+</ul>
+</div>
+<div class="fit-card bad">
+<h3 style="font-size: 1.15rem; display: flex; align-items: center; gap: 0.5rem;">
+<i class="bi bi-x-circle-fill" style="color: #fb7185;"></i> Not a Fit
+          </h3>
+<ul class="fit-list">
+<li><i class="bi bi-x" style="color: #fb7185;"></i> Basic IT helpdesk, printer setup, or desktop support (a local MSP is better for that).</li>
+<li><i class="bi bi-x" style="color: #fb7185;"></i> Pre-revenue startups looking for $500 brochure websites or quick Zapier hacks.</li>
+<li><i class="bi bi-x" style="color: #fb7185;"></i> Projects that require a 20-person offshore body shop billing by the hour.</li>
+</ul>
 </div>
 </div>
 </div>
@@ -422,30 +513,118 @@
 <section class="v2-section" id="framework">
 <div class="v2-container">
 <div class="section-head">
-<span class="mono-tag section-tag">Execution Rigor</span>
-<h2 class="section-title">How Engagements Actually Work</h2>
-<p class="section-subtitle">We remove risk through milestone-gated initial builds, establishing the foundation for long-term engineering partnerships and dedicated retainers.</p>
+<span class="mono-tag section-tag">How We Work</span>
+<h2 class="section-title">De-Risked From Day One</h2>
+<p class="section-subtitle">Every phase produces a verifiable deliverable in staging before anything touches your live operation.</p>
 </div>
 <div class="framework-timeline">
 <div class="timeline-step">
-<span class="step-num">PHASE 01</span>
-<h3 class="step-title">Architectural Discovery</h3>
-<p class="step-desc">A deep-dive technical interview to inspect your existing ERP schema, API bottlenecks, and operational pain points.</p>
+<span class="step-num">STEP 01</span>
+<h3 class="step-title">Free 30-Min Health Check</h3>
+<p class="step-desc">We review your ERP setup, manual bottlenecks, or EDI issues directly with Christopher and tell you honestly if it is worth fixing.</p>
 </div>
 <div class="timeline-step">
-<span class="step-num">PHASE 02</span>
+<span class="step-num">STEP 02</span>
 <h3 class="step-title">Fixed-Scope Blueprint</h3>
-<p class="step-desc">We deliver a clear SOW via Common Paper with unambiguous milestones, verifiable deliverables, and fixed pricing in USD.</p>
+<p class="step-desc">You receive a clear Common Paper SOW with exact milestones, timelines, and fixed pricing in USD before engineering begins.</p>
 </div>
 <div class="timeline-step">
-<span class="step-num">PHASE 03</span>
-<h3 class="step-title">Build & Swarm Integration</h3>
-<p class="step-desc">Our senior engineers write the code, deploy the agents, and conduct rigorous end-to-end integration tests in a staging sandbox.</p>
+<span class="step-num">STEP 03</span>
+<h3 class="step-title">Staging Build &amp; Proof</h3>
+<p class="step-desc">All code, migrations, and automations are built and tested against real production data copies in a safe staging sandbox.</p>
 </div>
 <div class="timeline-step">
-<span class="step-num">PHASE 04</span>
-<h3 class="step-title">Cutover & Retainer</h3>
-<p class="step-desc">Zero-downtime deployment and seamless transition into a dedicated monthly retainer for swarm telemetry, ongoing model tuning, and continuous workflow expansion.</p>
+<span class="step-num">STEP 04</span>
+<h3 class="step-title">Clean Cutover &amp; Support</h3>
+<p class="step-desc">Zero-downtime deployment, team handoff documentation, and optional monthly principal engineering backup.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive 3-Question ERP Quick-Check + Low-Friction Inline Lead Form -->
+<section class="v2-section" id="quick-contact" style="padding-top: 2rem;">
+<div class="v2-container">
+<div class="section-head">
+<span class="mono-tag section-tag">Start Small</span>
+<h2 class="section-title">Get a Straight Technical Answer in 24 Hours</h2>
+<p class="section-subtitle">Run the 30-second self-check, send a brief message, or grab 30 minutes directly on Christopher's calendar.</p>
+</div>
+<div class="conversion-grid">
+<!-- Left: 3-Question Self-Check + Direct Calendly -->
+<div class="conversion-panel">
+<span class="mono-tag" style="color: var(--accent-cyan);">30-Second Self-Check</span>
+<h3 style="font-size: 1.35rem; margin-top: 0.35rem;">Where Is Your Biggest Bottleneck?</h3>
+<form class="diag-fields" id="erp-diagnostic" onsubmit="return false;">
+<div class="form-field">
+<label for="diag_pain">1. What is slowing your team down most right now?</label>
+<select id="diag_pain" name="diag_pain">
+<option value="">Select primary bottleneck...</option>
+<option value="broken_erp">Broken Odoo setup / bad agency handoff</option>
+<option value="manual_orders">Manual PO entry, EDI chargebacks, or warehouse syncs</option>
+<option value="upgrade">Outdated Odoo version that needs a clean upgrade</option>
+<option value="cloud">High AWS/cloud costs or fragile reporting pipelines</option>
+</select>
+</div>
+<div class="form-field">
+<label for="diag_system">2. What core system do you run today?</label>
+<select id="diag_system" name="diag_system">
+<option value="">Select primary system...</option>
+<option value="Odoo ERP">Odoo ERP (Online, Odoo.sh, or Self-Hosted)</option>
+<option value="QuickBooks + Spreadsheets">QuickBooks + Spreadsheets / Shopify</option>
+<option value="NetSuite / Legacy ERP">NetSuite, Sage, or Legacy ERP</option>
+<option value="Custom AWS / Cloud Stack">Custom AWS / GCP / Internal App</option>
+</select>
+</div>
+<div class="form-field">
+<label for="diag_size">3. Approximate team size</label>
+<select id="diag_size" name="diag_size">
+<option value="">Select team size...</option>
+<option value="5-20 employees">5 to 20 employees</option>
+<option value="20-100 employees">20 to 100 employees</option>
+<option value="100+ employees">100+ employees</option>
+</select>
+</div>
+</form>
+<div aria-live="polite" class="diagnostic-output" id="diagnostic-result"></div>
+<div style="margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--border-subtle); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;">
+<div style="font-size: 0.86rem; color: var(--text-muted);">
+              Prefer to talk it through live?
+            </div>
+<a class="btn-v2-primary" href="#" onclick="return window.szgOpenCalendly('diagnostic_box');" style="padding: 0.7rem 1.35rem; font-size: 0.9rem;">
+<span>Book Free 30-Min Call</span>
+<i class="bi bi-calendar-event"></i>
+</a>
+</div>
+</div>
+<!-- Right: Low-Friction 3-Field Form -->
+<div class="conversion-panel">
+<span class="mono-tag" style="color: var(--accent-emerald);">Direct To Principal</span>
+<h3 style="font-size: 1.35rem; margin-top: 0.35rem;">Send a Quick Note to Christopher</h3>
+<p style="font-size: 0.88rem; color: var(--text-muted); margin-top: 0.35rem;">No sales reps, no drip spam. You get a direct reply from Las Vegas within 1 business day.</p>
+<form action="https://formspree.io/f/mqeyzggq" class="quick-form" id="szg-quick-form" method="POST">
+<input name="_subject" type="hidden" value="New ERP Health Check Inquiry - szglabs.com/austin-it-consulting.html"/>
+<div class="form-field">
+<label for="quick-name">Your Name</label>
+<input id="quick-name" name="name" placeholder="Jane Doe" required="" type="text"/>
+</div>
+<div class="form-field">
+<label for="quick-email">Work Email</label>
+<input id="quick-email" name="email" placeholder="jane@company.com" required="" type="email"/>
+</div>
+<div class="form-field">
+<label for="quick-message">What do you want fixed or automated?</label>
+<textarea id="quick-message" name="message" placeholder="Example: We run Odoo 16 and spend 15 hours a week keying retailer POs by hand..." required="" rows="4"></textarea>
+</div>
+<button class="btn-v2-primary" style="width: 100%; justify-content: center; padding: 0.85rem 1.5rem; font-size: 0.98rem;" type="submit">
+<span>Send Message Directly</span>
+<i class="bi bi-send"></i>
+</button>
+<div aria-live="polite" class="form-status" id="quick-form-status"></div>
+</form>
+<div style="margin-top: 1rem; font-size: 0.82rem; color: var(--text-dim); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem;">
+<span>Or email: <a href="mailto:christopher.oneal@szglabs.com" style="color: var(--accent-cyan);">christopher.oneal@szglabs.com</a></span>
+<span>Call/Text: <a href="tel:+17025303654" style="color: var(--accent-cyan);">+1 (702) 530-3654</a></span>
+</div>
 </div>
 </div>
 </div>
@@ -457,47 +636,19 @@
 <span class="mono-tag section-tag">Clarity</span>
 <h2 class="section-title">Frequently Asked Questions</h2>
 </div>
-<div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 1rem;">
-<div class="schematic-node" style="padding: 1.5rem; margin-bottom: 1rem;">
+<div style="max-width: 820px; margin: 0 auto; display: flex; flex-direction: column; gap: 1rem;"><div class="schematic-node" style="padding: 1.5rem; margin-bottom: 1rem;">
 <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem; color: #fff;">Do you provide on-site IT and AI consulting in Austin?</h3>
 <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">SZG Labs is headquartered in Las Vegas, just a short flight away. We provide dedicated, on-site technical consulting, architecture planning, and engineering execution for our Austin clients when physical presence is required, seamlessly blending remote engineering with strategic on-site collaboration.</p>
-</div>
-
-<div class="schematic-node" style="padding: 1.5rem; margin-bottom: 1rem;">
+</div><div class="schematic-node" style="padding: 1.5rem; margin-bottom: 1rem;">
 <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem; color: #fff;">How does SZG Labs differ from typical Austin managed IT services (MSPs)?</h3>
 <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">Unlike standard MSPs that focus primarily on helpdesk ticketing and printer support, SZG Labs delivers senior engineering capacity for complex enterprise systems: AI/LLM integration, custom software, ERP implementation (Odoo), EDI data exchange, and cloud architecture.</p>
-</div>
-
-<div class="schematic-node" style="padding: 1.5rem; margin-bottom: 1rem;">
+</div><div class="schematic-node" style="padding: 1.5rem; margin-bottom: 1rem;">
 <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem; color: #fff;">What AI integration solutions do you provide for Austin businesses?</h3>
 <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">We build private Retrieval-Augmented Generation (RAG) search using machine learning and artificial intelligence across internal documents, automated booking and supply chain data processing using LLMs, intelligent CRM/ERP assistants, and high-performance data pipelines on AWS.</p>
-</div>
-
-<div class="schematic-node" style="padding: 1.5rem; margin-bottom: 1rem;">
+</div><div class="schematic-node" style="padding: 1.5rem; margin-bottom: 1rem;">
 <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem; color: #fff;">How do we get started with SZG Labs in Austin?</h3>
 <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">You can schedule a free 30-minute consultation directly on our website or contact our engineering team at +1 (702) 530-3654. We will review your technical requirements and define an actionable implementation plan.</p>
-</div>
-</div>
-</div>
-</section>
-<!-- Final CTA -->
-<section class="v2-cta-section">
-<div class="v2-container">
-<div class="cta-box">
-<span class="mono-tag section-tag">Take the Next Step</span>
-<h2>Ready to Automate Your Enterprise Operations?</h2>
-<p>Book a direct 30-minute discovery call with our Principal Architect to review your systems architecture and evaluate automation ROI.</p>
-<div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
-<a class="btn-v2-primary" href="#" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/szglabs-sales/30min'}); return false;" style="padding: 0.85rem 2rem; font-size: 1.05rem;">
-<span>Schedule Discovery Call</span>
-<i class="bi bi-calendar-event"></i>
-</a>
-<a class="btn-v2-secondary" href="mailto:sales@szglabs.com" style="padding: 0.85rem 2rem; font-size: 1.05rem;">
-<span>Contact via Email</span>
-<i class="bi bi-envelope"></i>
-</a>
-</div>
-</div>
+</div></div>
 </div>
 </section>
 <!-- Footer -->
@@ -515,17 +666,18 @@
 <div class="footer-social" style="margin-top: 1rem;">
 <a aria-label="LinkedIn" href="https://www.linkedin.com/company/szglabs" rel="noopener" target="_blank"><i class="bi bi-linkedin"></i></a>
 <a aria-label="GitHub" href="https://github.com/szglabs" rel="noopener" target="_blank"><i class="bi bi-github"></i></a>
-<a aria-label="Share on X" href="https://twitter.com/share?url=https://szglabs.com&text=Discover%20expert%20engineering%20and%20enterprise%20solutions%20at%20SZG%20Labs!" rel="noopener" target="_blank"><i class="bi bi-twitter-x"></i></a>
+<a aria-label="DEV.to" href="https://dev.to/szglabs" rel="noopener" target="_blank"><i class="bi bi-code-square"></i></a>
 </div>
 </div>
 <div class="footer-col">
 <h3 class="footer-heading">Quick Links</h3>
 <ul class="footer-links-list">
-<li><a href="#architecture">Architecture</a></li>
-<li><a href="#capabilities">Capabilities</a></li>
-<li><a href="#model">Engineering Model</a></li>
-<li><a href="#framework">Process</a></li>
-<li><a href="#faq">FAQ</a></li>
+<li><a href="#results">Client Results</a></li>
+<li><a href="#capabilities">What We Fix</a></li>
+<li><a href="#founder">Principal Architect</a></li>
+<li><a href="#pricing">Pricing</a></li>
+<li><a href="#quick-contact">ERP Quick Check</a></li>
+<li><a href="contact.html">Contact</a></li>
 <li><a href="security.html">Security</a></li>
 <li><a href="subprocessors.html">Subprocessors</a></li>
 <li><a href="privacy-policy.html">Privacy Policy</a></li>
@@ -535,37 +687,36 @@
 <div class="footer-col">
 <h3 class="footer-heading">Service Areas</h3>
 <ul class="footer-links-list">
-<li><a href="las-vegas-it-consulting.html">IT & AI Consulting in Las Vegas</a></li>
-<li><a href="los-angeles-it-consulting.html">IT & AI Consulting in Los Angeles</a></li>
-<li><a href="seattle-it-consulting.html">IT & AI Consulting in Seattle</a></li>
-<li><a href="phoenix-it-consulting.html">IT & AI Consulting in Phoenix</a></li>
-<li><a href="salt-lake-city-it-consulting.html">IT & AI Consulting in Salt Lake City</a></li>
-<li><a href="san-francisco-it-consulting.html">IT & AI Consulting in San Francisco</a></li>
-<li><a href="austin-it-consulting.html">IT & AI Consulting in Austin</a></li>
-<li><a href="dallas-it-consulting.html">IT & AI Consulting in Dallas</a></li>
-<li><a href="new-york-it-consulting.html">IT & AI Consulting in NYC</a></li>
-<li><a href="boston-it-consulting.html">IT & AI Consulting in Boston</a></li>
-<li><a href="washington-dc-it-consulting.html">IT & AI Consulting in Washington D.C.</a></li>
-<li><a href="atlanta-it-consulting.html">IT & AI Consulting in Atlanta</a></li>
-<li><a href="miami-it-consulting.html">IT & AI Consulting in Miami</a></li>
-<li><a href="reno-it-consulting.html">IT & AI Consulting in Reno</a></li>
-<li><a href="boise-it-consulting.html">IT & AI Consulting in Boise</a></li>
-<li><a href="greenville-it-consulting.html">IT & AI Consulting in Greenville</a></li>
-<li><a href="el-paso-it-consulting.html">IT & AI Consulting in El Paso</a></li>
+<li><a href="las-vegas-it-consulting.html">IT &amp; AI Consulting in Las Vegas</a></li>
+<li><a href="reno-it-consulting.html">IT &amp; AI Consulting in Reno</a></li>
+<li><a href="los-angeles-it-consulting.html">IT &amp; AI Consulting in Los Angeles</a></li>
+<li><a href="seattle-it-consulting.html">IT &amp; AI Consulting in Seattle</a></li>
+<li><a href="phoenix-it-consulting.html">IT &amp; AI Consulting in Phoenix</a></li>
+<li><a href="salt-lake-city-it-consulting.html">IT &amp; AI Consulting in Salt Lake City</a></li>
+<li><a href="san-francisco-it-consulting.html">IT &amp; AI Consulting in San Francisco</a></li>
+<li><a href="austin-it-consulting.html">IT &amp; AI Consulting in Austin</a></li>
+<li><a href="dallas-it-consulting.html">IT &amp; AI Consulting in Dallas</a></li>
+<li><a href="new-york-it-consulting.html">IT &amp; AI Consulting in NYC</a></li>
+<li><a href="boston-it-consulting.html">IT &amp; AI Consulting in Boston</a></li>
+<li><a href="washington-dc-it-consulting.html">IT &amp; AI Consulting in Washington D.C.</a></li>
+<li><a href="atlanta-it-consulting.html">IT &amp; AI Consulting in Atlanta</a></li>
+<li><a href="miami-it-consulting.html">IT &amp; AI Consulting in Miami</a></li>
+<li><a href="boise-it-consulting.html">IT &amp; AI Consulting in Boise</a></li>
+<li><a href="greenville-it-consulting.html">IT &amp; AI Consulting in Greenville</a></li>
+<li><a href="el-paso-it-consulting.html">IT &amp; AI Consulting in El Paso</a></li>
 </ul>
 </div>
 <div class="footer-col">
-<h3 class="footer-heading">Trust & Reviews</h3>
+<h3 class="footer-heading">Trust &amp; Profiles</h3>
 <ul class="footer-links-list">
-            <li><a href="https://www.einpresswire.com/article/948618913/szg-labs-deploys-senior-engineered-agentic-ai-swarms-to-automate-enterprise-workflows-and-modernize-erp-systems?n=2" target="_blank" rel="noopener">AP News Syndication</a></li>
-            <li><a href="https://www.einpresswire.com/report/KdlIbCiQTrl0S7zK?n=2" target="_blank" rel="noopener">Media Coverage Report</a></li>
-<li><a href="https://clutch.co/profile/szg-labs" rel="noopener" target="_blank">Clutch Profile (5.0 Rating)</a></li>
+<li><a href="https://clutch.co/profile/szg-labs" rel="noopener" target="_blank">Clutch Profile (5.0)</a></li>
+<li><a href="https://www.bbb.org/us/nv/las-vegas/profile/software-consultants/szg-labs-llc-1086-90095084" rel="noopener" target="_blank">BBB Accredited Business</a></li>
 <li><a href="https://www.trustpilot.com/review/szglabs.com" rel="noopener" target="_blank">Trustpilot Reviews</a></li>
-<li><a href="https://www.bbb.org/us/nv/las-vegas/profile/software-consultants/szg-labs-llc-1086-90095084" rel="noopener" target="_blank">BBB Accredited</a></li>
 <li><a href="https://www.g2.com/sellers/szg-labs" rel="noopener" target="_blank">G2 Profile</a></li>
 <li><a href="https://www.goodfirms.co/company/szg-labs" rel="noopener" target="_blank">GoodFirms</a></li>
 <li><a href="https://www.crunchbase.com/organization/szg-labs" rel="noopener" target="_blank">Crunchbase</a></li>
-<li><a href="https://dev.to/szglabs" rel="noopener" target="_blank">DEV.to Blog</a></li>
+<li><a href="https://dev.to/szglabs" rel="noopener" target="_blank">DEV.to Engineering Blog</a></li>
+<li><a href="https://www.einpresswire.com/article/948618913/szg-labs-deploys-senior-engineered-agentic-ai-swarms-to-automate-enterprise-workflows-and-modernize-erp-systems?n=2" rel="noopener" target="_blank">Press Release (EIN Presswire)</a></li>
 </ul>
 </div>
 </div>
@@ -578,35 +729,5 @@
 <a aria-label="Scroll to top" class="scroll-top-btn" href="#" id="scrollTopBtn">
 <i class="bi bi-arrow-up-short"></i>
 </a>
-<script>
-    // Scroll to Top
-    const scrollTopBtn = document.getElementById('scrollTopBtn');
-    window.addEventListener('scroll', () => {
-      if (window.scrollY > 400) {
-        scrollTopBtn.classList.add('visible');
-      } else {
-        scrollTopBtn.classList.remove('visible');
-      }
-    });
-    scrollTopBtn.addEventListener('click', (e) => {
-      e.preventDefault();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-
-    // Mobile Menu Toggle
-    const mobileToggle = document.querySelector('.mobile-menu-toggle');
-    const navLinks = document.querySelector('.v2-nav-links');
-    if (mobileToggle && navLinks) {
-      mobileToggle.addEventListener('click', () => {
-        navLinks.classList.toggle('mobile-open');
-        const icon = mobileToggle.querySelector('i');
-        if (navLinks.classList.contains('mobile-open')) {
-          icon.className = 'bi bi-x-lg';
-        } else {
-          icon.className = 'bi bi-list';
-        }
-      });
-    }
-  </script>
 </body>
 </html>
