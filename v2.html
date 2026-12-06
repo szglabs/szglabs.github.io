@@ -4,7 +4,6 @@
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XECZEMWSLH"></script>
   <script>
-    // Developer Opt-Out: Visit szglabs.com/?optout=1 to disable tracking on this device
     if (window.location.search.indexOf('optout=1') !== -1) {
       localStorage.setItem('szg_ga_optout', 'true');
       alert('SZG Labs Developer Mode: Google Analytics disabled for this device/browser.');
@@ -15,7 +14,6 @@
     if (localStorage.getItem('szg_ga_optout') === 'true') {
       window['ga-disable-G-XECZEMWSLH'] = true;
     }
-
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
@@ -23,724 +21,1270 @@
   </script>
 
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Autonomous Agentic AI & Enterprise Systems Architecture | SZG Labs</title>
-  <meta name="description" content="SZG Labs architects production-grade Multi-Agent AI Swarms, Odoo ERP migrations, high-throughput EDI pipelines, and mission-critical cloud infrastructure. 100% senior US engineers.">
-  <meta name="keywords" content="Agentic AI, Multi-Agent Swarms, Odoo ERP Architecture, ERP Rescues, EDI Integration, AWS Bedrock, DevOps, Senior Engineering Consulting">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://szglabs.com/">
-  <meta property="og:title" content="Autonomous Agentic AI & Enterprise Systems Architecture | SZG Labs">
-  <meta property="og:description" content="SZG Labs architects production-grade Multi-Agent AI Swarms, Odoo ERP migrations, high-throughput EDI pipelines, and mission-critical cloud infrastructure. 100% senior US engineers.">
-  <meta property="og:image" content="https://szglabs.com/assets/img/social-image.png">
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Autonomous Agentic AI & Enterprise Systems Architecture | SZG Labs">
-  <meta name="twitter:description" content="SZG Labs architects production-grade Multi-Agent AI Swarms, Odoo ERP migrations, high-throughput EDI pipelines, and mission-critical cloud infrastructure. 100% senior US engineers.">
-  <meta name="twitter:image" content="https://szglabs.com/assets/img/social-image.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SZG Labs | Senior ERP, EDI &amp; AI Systems Engineering</title>
+  <meta name="description" content="Boutique US systems engineering practice specializing in Odoo ERP rescues, retail EDI pipelines, guardrailed AI workflows, and cloud infrastructure.">
+  <meta name="robots" content="noindex, nofollow">
 
-  <link rel="canonical" href="https://szglabs.com/">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 
-  <!-- High-Precision Modern Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Icons -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-
-  <!-- V2 Stylesheet -->
-  <link href="assets/css/v2.css?v=1.2" rel="stylesheet">
-
-  <!-- Calendly Widget -->
   <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
   <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js" defer></script>
 
-  <!-- Structured Data -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": ["Organization", "LocalBusiness"],
-    "name": "SZG Labs",
-    "legalName": "SZG Labs, LLC",
-    "url": "https://szglabs.com/",
-    "logo": "https://szglabs.com/assets/img/logo.svg",
-    "email": "sales@szglabs.com",
-    "telephone": "+1-702-530-3654",
-    "foundingDate": "2026-03-20",
-    "description": "SZG Labs is a senior engineering consultancy delivering Agentic AI workflow automation, Odoo ERP architecture, DevOps, custom software development, data pipeline engineering, and enterprise systems integration for mid-market and enterprise clients across the United States.",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "930 S 4th St, Ste 209 #6239",
-      "addressLocality": "Las Vegas",
-      "addressRegion": "NV",
-      "postalCode": "89101",
-      "addressCountry": "US"
-    },
-    "founder": {
-      "@type": "Person",
-      "name": "Christopher O'Neal",
-      "jobTitle": "Managing Member & Principal Architect"
-    },
-    "knowsAbout": [
-      "Agentic AI Workflow Automation",
-      "Odoo ERP Architecture and Implementation",
-      "Retrieval-Augmented Generation (RAG)",
-      "Large Language Model (LLM) Integration",
-      "DevOps and Cloud Architecture",
-      "AWS Bedrock and LLM Orchestration",
-      "Data Pipeline Engineering",
-      "EDI Integration (ANSI X12)",
-      "Enterprise Systems Integration",
-      "Custom API Development",
-      "Autonomous AI Agent Workflows"
-    ],
-    "sameAs": [
-      "https://www.linkedin.com/company/szglabs",
-      "https://clutch.co/profile/szg-labs",
-      "https://themanifest.com/company/szg-labs",
-      "https://www.crunchbase.com/organization/szg-labs",
-      "https://www.g2.com/sellers/szg-labs",
-      "https://github.com/szglabs",
-      "https://dev.to/szglabs",
-      "https://huggingface.co/szglabs",
-      "https://medium.com/@szglabs",
-      "https://www.goodfirms.co/company/szg-labs",
-      "https://www.trustpilot.com/review/szglabs.com",
-      "https://www.bbb.org/us/nv/las-vegas/profile/software-consultants/szg-labs-llc-1086-90095084",
-      "https://www.alignable.com/las-vegas-nv/szg-labs"
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "serviceType": "Engineering & AI Integration Services",
-    "provider": {
-      "@type": "Organization",
-      "name": "SZG Labs",
-      "url": "https://szglabs.com/"
-    },
-    "areaServed": "US",
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "Engineering and Delivery Services",
-      "itemListElement": [
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "AI Systems and Enterprise LLM Integration"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "DevOps Engineering Support"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Software Engineering and Development"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Data Pipeline Engineering"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Enterprise Integration and Automation Solutions"
-          }
-        }
-      ]
+  <style>
+    :root {
+      --bg: #05070b;
+      --bg-elev: #0a0e16;
+      --bg-panel: rgba(13, 18, 29, 0.72);
+      --hairline: rgba(255, 255, 255, 0.08);
+      --hairline-strong: rgba(255, 255, 255, 0.16);
+      --ink: #f8fafc;
+      --ink-secondary: #94a3b8;
+      --ink-muted: #64748b;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --emerald: #34d399;
+      --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+      --max-w: 1120px;
     }
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "How does Agentic AI automation compare to hiring manual data entry clerks?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "A single autonomous agent pipeline built by SZG Labs operates 24/7 without human fatigue, eliminating the cost of 1 to 3 full-time data entry personnel (which typically cost 45,000 USD to 60,000 USD per year each in salary, payroll taxes, and overhead). Most clients recoup their entire project investment within 2 to 4 months of production launch."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Do you work with existing in-house engineering teams?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. We frequently embed directly alongside existing VP of Engineering or IT teams to take ownership of complex initiatives, such as an Odoo ERP migration or an AWS AI agent integration, allowing internal developers to stay focused on primary product features."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What is your billing and contracting structure?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "All engagements are governed by standardized Common Paper agreements with clearly defined milestone gates. In accordance with our rigorous engineering policy, no production code or cloud infrastructure is deployed before milestone deposits clear in our US business account."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Where is SZG Labs located and what areas do you serve?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "SZG Labs is headquartered in Las Vegas, Nevada, and delivers both on-site engineering in the Las Vegas metro area and remote engineering services across the United States."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Does SZG Labs specialize in Odoo ERP?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. SZG Labs specializes in Odoo ERP architecture, implementation, and customization across versions 17 through 19. We handle complex multi-company configurations, custom module development, inventory and manufacturing workflows, and integrations with third-party systems including eCommerce platforms, warehouse management systems, and EDI trading partners."
-        }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease, opacity 0.2s ease;
+    }
+
+    .wrap {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 1.75rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    /* Navigation */
+    .nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: rgba(5, 7, 11, 0.78);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .nav-inner {
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .brand img {
+      height: 28px;
+      width: auto;
+      filter: invert(1);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2.25rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.875rem;
+      font-weight: 400;
+      color: var(--ink-secondary);
+    }
+
+    .nav-links a:hover {
+      color: var(--ink);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      font-family: var(--font-display);
+      font-size: 0.9rem;
+      font-weight: 600;
+      border-radius: 999px;
+      cursor: pointer;
+      border: 1px solid transparent;
+      white-space: nowrap;
+      transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--ink);
+      color: #05070b;
+      padding: 0.85rem 1.65rem;
+    }
+
+    .btn-primary:hover {
+      background: #e2e8f0;
+      transform: translateY(-1px);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--ink);
+      border-color: var(--hairline-strong);
+      padding: 0.85rem 1.55rem;
+    }
+
+    .btn-ghost:hover {
+      border-color: rgba(255, 255, 255, 0.38);
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .btn-nav {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--ink);
+      border-color: var(--hairline-strong);
+      padding: 0.5rem 1.15rem;
+      font-size: 0.82rem;
+    }
+
+    .btn-nav:hover {
+      background: var(--ink);
+      color: #05070b;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      padding: 10.5rem 0 6.5rem;
+      border-bottom: 1px solid var(--hairline);
+      overflow: hidden;
+    }
+
+    #studio-3d {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+      opacity: 0.82;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 3rem;
+      align-items: end;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 10px var(--emerald);
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.65rem, 5.4vw, 4.35rem);
+      font-weight: 700;
+      line-height: 1.06;
+      letter-spacing: -0.035em;
+      color: var(--ink);
+      margin-bottom: 1.65rem;
+    }
+
+    h1 .subtle {
+      color: var(--ink-secondary);
+      font-weight: 500;
+    }
+
+    .hero-lead {
+      font-size: 1.125rem;
+      color: var(--ink-secondary);
+      max-width: 580px;
+      line-height: 1.7;
+      font-weight: 400;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .hero-aside {
+      border-left: 1px solid var(--hairline);
+      padding-left: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .aside-stat {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+
+    .aside-stat .val {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .aside-stat .lbl {
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+    }
+
+    /* Trust Strip */
+    .trust-strip {
+      margin-top: 5rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid var(--hairline);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+    }
+
+    .trust-strip a:hover {
+      color: var(--ink);
+    }
+
+    .trust-strip strong {
+      color: var(--ink-secondary);
+      font-weight: 500;
+    }
+
+    /* Sections */
+    section.band {
+      padding: 6.5rem 0;
+      border-bottom: 1px solid var(--hairline);
+      position: relative;
+    }
+
+    .band-header {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 2.5rem;
+      margin-bottom: 3.75rem;
+      align-items: baseline;
+    }
+
+    .band-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 3vw, 2.45rem);
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.18;
+      color: var(--ink);
+      max-width: 680px;
+    }
+
+    .band-sub {
+      color: var(--ink-secondary);
+      font-size: 1rem;
+      max-width: 600px;
+      margin-top: 0.85rem;
+    }
+
+    /* Architectural 3-Workflow Switcher */
+    .arch-frame {
+      background: var(--bg-panel);
+      border: 1px solid var(--hairline);
+      border-radius: 16px;
+      overflow: hidden;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .arch-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding: 1rem 1.5rem;
+      border-bottom: 1px solid var(--hairline);
+      background: rgba(10, 14, 22, 0.85);
+    }
+
+    .arch-tabs {
+      display: flex;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+    }
+
+    .arch-tab {
+      background: transparent;
+      border: 1px solid transparent;
+      color: var(--ink-muted);
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      font-weight: 500;
+      padding: 0.45rem 0.95rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .arch-tab:hover {
+      color: var(--ink);
+    }
+
+    .arch-tab.active {
+      color: var(--ink);
+      background: rgba(255, 255, 255, 0.07);
+      border-color: var(--hairline-strong);
+    }
+
+    .arch-stages {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    .arch-step {
+      padding: 2.25rem 2rem;
+      border-right: 1px solid var(--hairline);
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      transition: background-color 0.25s ease;
+    }
+
+    .arch-step:last-child {
+      border-right: none;
+    }
+
+    .arch-step:hover {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .arch-step-num {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--accent);
+      letter-spacing: 0.08em;
+    }
+
+    .arch-step h3 {
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--ink);
+      letter-spacing: -0.015em;
+    }
+
+    .arch-step p {
+      font-size: 0.9rem;
+      color: var(--ink-secondary);
+      line-height: 1.6;
+    }
+
+    .arch-foot {
+      padding: 1rem 1.75rem;
+      border-top: 1px solid var(--hairline);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      font-size: 0.86rem;
+      color: var(--ink-secondary);
+      background: rgba(5, 7, 11, 0.65);
+    }
+
+    .arch-foot .tag {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--emerald);
+      margin-right: 0.6rem;
+    }
+
+    /* Selected Outcomes (Hairline 3-Col Table) */
+    .outcomes-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--hairline);
+      border-left: 1px solid var(--hairline);
+    }
+
+    .outcome-cell {
+      padding: 2.5rem 2rem;
+      border-right: 1px solid var(--hairline);
+      border-bottom: 1px solid var(--hairline);
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+      transition: background-color 0.25s ease;
+    }
+
+    .outcome-cell:hover {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .outcome-kpi {
+      font-family: var(--font-display);
+      font-size: 2.5rem;
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      line-height: 1;
+      color: var(--ink);
+    }
+
+    .outcome-title {
+      font-family: var(--font-display);
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .outcome-desc {
+      font-size: 0.9rem;
+      color: var(--ink-secondary);
+      line-height: 1.65;
+    }
+
+    /* Practice Areas (2x2 Architectural Grid) */
+    .practice-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 3rem 4rem;
+    }
+
+    .practice-item {
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--hairline);
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .practice-item h3 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    .practice-item p {
+      font-size: 0.94rem;
+      color: var(--ink-secondary);
+      line-height: 1.68;
+    }
+
+    .practice-tags {
+      margin-top: 0.4rem;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      letter-spacing: 0.04em;
+    }
+
+    /* Engagements / Pricing (Minimal 3-Col) */
+    .tiers-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .tier {
+      background: var(--bg-elev);
+      border: 1px solid var(--hairline);
+      border-radius: 14px;
+      padding: 2.25rem 1.85rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .tier:hover {
+      border-color: var(--hairline-strong);
+      transform: translateY(-2px);
+    }
+
+    .tier.featured {
+      border-color: rgba(56, 189, 248, 0.4);
+      background: linear-gradient(180deg, rgba(16, 25, 42, 0.9) 0%, rgba(10, 14, 22, 0.95) 100%);
+    }
+
+    .tier-price {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+    }
+
+    .tier-note {
+      font-size: 0.82rem;
+      color: var(--accent);
+    }
+
+    .tier ul {
+      list-style: none;
+      margin-top: 0.75rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--hairline);
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      font-size: 0.88rem;
+      color: var(--ink-secondary);
+    }
+
+    .tier li::before {
+      content: '->';
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--ink-muted);
+      margin-right: 0.55rem;
+    }
+
+    .retainer-line {
+      margin-top: 1.5rem;
+      padding: 1.15rem 1.5rem;
+      border: 1px solid var(--hairline);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.9rem;
+      color: var(--ink-secondary);
+    }
+
+    /* Contact Block */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.05fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .contact-meta {
+      margin-top: 2rem;
+      padding-top: 1.75rem;
+      border-top: 1px solid var(--hairline);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+      font-size: 0.9rem;
+    }
+
+    .contact-meta .lbl {
+      display: block;
+      margin-bottom: 0.25rem;
+    }
+
+    .contact-meta a {
+      color: var(--ink);
+      font-weight: 500;
+    }
+
+    .contact-meta a:hover {
+      color: var(--accent);
+    }
+
+    .form-card {
+      background: var(--bg-elev);
+      border: 1px solid var(--hairline);
+      border-radius: 16px;
+      padding: 2.25rem;
+    }
+
+    .field {
+      margin-bottom: 1.15rem;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      margin-bottom: 0.4rem;
+    }
+
+    .field input,
+    .field textarea {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--hairline-strong);
+      border-radius: 10px;
+      padding: 0.78rem 0.95rem;
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 0.92rem;
+      transition: border-color 0.2s ease;
+    }
+
+    .field input:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .form-msg {
+      margin-top: 0.75rem;
+      font-size: 0.86rem;
+    }
+
+    .form-msg.ok { color: var(--emerald); }
+    .form-msg.err { color: #fb7185; }
+
+    /* Footer */
+    footer {
+      padding: 3rem 0;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+    }
+
+    .foot-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    .foot-links {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .foot-links a:hover {
+      color: var(--ink);
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .band-header,
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
       }
-    ]
-  }
-  </script>
+      .hero-aside {
+        border-left: none;
+        border-top: 1px solid var(--hairline);
+        padding-left: 0;
+        padding-top: 1.75rem;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 2rem;
+      }
+      .arch-stages,
+      .outcomes-grid,
+      .tiers-grid {
+        grid-template-columns: 1fr;
+      }
+      .arch-step {
+        border-right: none;
+        border-bottom: 1px solid var(--hairline);
+      }
+      .arch-step:last-child {
+        border-bottom: none;
+      }
+      .practice-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .nav-links {
+        display: none;
+      }
+      .hero {
+        padding: 8.5rem 0 4.5rem;
+      }
+      section.band {
+        padding: 4.5rem 0;
+      }
+      #studio-3d {
+        opacity: 0.45;
+      }
+      .contact-meta {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
+<body>
 
-<body class="v2-body">
-  <div class="bg-grid-overlay"></div>
-  <div class="ambient-glow"></div>
+  <!-- Minimal Fixed Navigation -->
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="index.html" class="brand" aria-label="SZG Labs">
+        <img src="assets/img/logo.svg" alt="SZG Labs">
+      </a>
 
-  <!-- Header -->
-  <header class="v2-header">
-    <div class="v2-container">
-      <div class="v2-nav-wrapper">
-        <a href="v2.html" class="v2-brand" aria-label="SZG Labs Home">
-          <img src="assets/img/logo.svg" alt="SZG Labs" class="v2-brand-logo">
-        </a>
+      <ul class="nav-links">
+        <li><a href="#work">Selected Work</a></li>
+        <li><a href="#practice">Practice</a></li>
+        <li><a href="#engagements">Engagements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
 
-        <ul class="v2-nav-links">
-          <li><a href="#architecture">Architecture</a></li>
-          <li><a href="#capabilities">Capabilities</a></li>
-          <li><a href="#model">Model</a></li>
-          <li><a href="#framework">Process</a></li>
-          <li><a href="#faq">FAQ</a></li>
-        </ul>
-
-        <div style="display: flex; align-items: center; gap: 1rem;">
-          <a href="#" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/szglabs-sales/30min'}); return false;" class="btn-v2-nav">
-            <span>Book Consultation</span>
-            <i class="bi bi-arrow-right-short" style="font-size: 1.1rem;"></i>
-          </a>
-          <button class="mobile-menu-toggle" aria-label="Toggle navigation">
-            <i class="bi bi-list"></i>
-          </button>
-        </div>
-      </div>
+      <a href="#" onclick="return openReview('nav');" class="btn btn-nav">Book Review</a>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="v2-hero">
-    <div class="v2-container">
-      <div class="v2-hero-content">
-        <div class="badge-live-pill">
-          <span class="pulse-dot"></span>
-          <span>AUTONOMOUS ENTERPRISE ARCHITECTURE</span>
-        </div>
-
-        <h1 class="v2-hero-title">
-          <span class="gradient-text">Engineered for Scale.</span><br>
-          <span class="gradient-accent">Automated by Agentic AI.</span>
-        </h1>
-
-        <p class="v2-hero-subtitle">
-          We rescue failing Odoo ERPs, eliminate manual data entry, and architect mission-critical cloud infrastructure powered by Agentic AI. Engineered directly by senior US practitioners, with zero junior handoffs.
-        </p>
-
-        <div class="v2-hero-cta-group">
-          <a href="#" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/szglabs-sales/30min'}); return false;" class="btn-v2-primary" style="padding: 0.8rem 1.75rem; font-size: 1rem;">
-            <span>Schedule Architecture Review</span>
-            <i class="bi bi-calendar3"></i>
-          </a>
-          <a href="#architecture" class="btn-v2-secondary" style="padding: 0.8rem 1.75rem; font-size: 1rem;">
-            <span>View Live Swarm Blueprint</span>
-            <i class="bi bi-cpu"></i>
-          </a>
-        </div>
-
-        <div class="trust-bar">
-          <div class="trust-item">
-            <i class="bi bi-star-fill trust-star"></i>
-            <span><strong>Verified on Clutch</strong> (5.0 ★)</span>
-          </div>
-          <div class="trust-item">
-            <i class="bi bi-shield-check" style="color: var(--accent-emerald);"></i>
-            <span><strong>Trustpilot Verified</strong> Partner</span>
-          </div>
-          <div class="trust-item">
-            <i class="bi bi-person-check" style="color: var(--accent-cyan);"></i>
-            <span><strong>100% US Senior Engineers</strong></span>
-          </div>
-          <div class="trust-item">
-            <i class="bi bi-geo-alt" style="color: var(--accent-violet);"></i>
-            <span><strong>Las Vegas, NV</strong> Global HQ</span>
-          </div>
-        </div>
-              <div class="media-trust-bar">
-          <span class="media-trust-label">As Featured On & Syndicated Via</span>
-          <div class="media-badges-group">
-            <a href="https://www.einpresswire.com/article/948618913/szg-labs-deploys-senior-engineered-agentic-ai-swarms-to-automate-enterprise-workflows-and-modernize-erp-systems?n=2" target="_blank" rel="noopener" class="media-badge-pill" title="Associated Press Placement">
-              <span class="media-dot"></span>
-              <strong>AP News</strong>
-            </a>
-            <a href="https://www.einpresswire.com/report/KdlIbCiQTrl0S7zK?n=2" target="_blank" rel="noopener" class="media-badge-pill" title="Google News Distribution">
-              <span class="media-dot"></span>
-              <strong>Google News</strong>
-            </a>
-            <a href="https://www.einpresswire.com/report/KdlIbCiQTrl0S7zK?n=2" target="_blank" rel="noopener" class="media-badge-pill" title="Nexstar Media Group Broadcast Affiliates (FOX, ABC, CBS, NBC)">
-              <span class="media-dot"></span>
-              <strong>FOX &bull; ABC &bull; CBS &bull; NBC</strong>
-            </a>
-            <a href="https://www.einpresswire.com/report/KdlIbCiQTrl0S7zK?n=2" target="_blank" rel="noopener" class="media-badge-pill" title="Enterprise Financial & Research Terminals">
-              <span class="media-dot"></span>
-              <strong>Bloomberg Terminals</strong>
-            </a>
-            <a href="https://www.einpresswire.com/article/948618913/szg-labs-deploys-senior-engineered-agentic-ai-swarms-to-automate-enterprise-workflows-and-modernize-erp-systems?n=2" target="_blank" rel="noopener" class="media-badge-pill" title="Global Newswire Syndication">
-              <span class="media-dot"></span>
-              <strong>EIN Presswire</strong>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Agent Swarm Interactive Schematic (Replaces the Cartoon Clip Art) -->
-      <div id="architecture" class="swarm-schematic-card">
-        <div class="swarm-card-header">
-          <div class="window-dots">
-            <span class="window-dot red"></span>
-            <span class="window-dot yellow"></span>
-            <span class="window-dot green"></span>
-          </div>
-          <div>SZG_AGENT_SWARM_RUNTIME // PIPELINE: ENTERPRISE-OPS-ORCHESTRATION</div>
-          <div style="color: var(--accent-emerald); display: flex; align-items: center; gap: 0.35rem;">
-            <span class="pulse-dot"></span> LIVE TTY
-          </div>
-        </div>
-
-        <div class="swarm-live-canvas">
-          <!-- Col 1: Chat Interfaces (Human-in-the-Loop) -->
-          <div class="swarm-column">
-            <div class="swarm-column-label">Your Workspace</div>
-            
-            <div class="schematic-node active-pulse">
-              <div class="node-header">
-                <span class="node-tag">CHAT.01</span>
-                <span class="node-status">ACTIVE</span>
-              </div>
-              <div class="node-title">Microsoft Teams</div>
-              <div class="node-desc">Direct chat interface with your AI employees</div>
-            </div>
-
-            <div class="schematic-node">
-              <div class="node-header">
-                <span class="node-tag">CHAT.02</span>
-                <span class="node-status">MONITORING</span>
-              </div>
-              <div class="node-title">Slack & Email</div>
-              <div class="node-desc">Approve tasks, delegate work, get notified</div>
-            </div>
-          </div>
-
-          <!-- Connector 1 -->
-          <div class="schematic-connector">
-            <span>DELEGATE</span>
-            <div class="wire-line"></div>
-            <i class="bi bi-chevron-right"></i>
-          </div>
-
-          <!-- Col 2: The Agentic Swarm Core -->
-          <div class="swarm-column">
-            <div class="swarm-column-label">AI Employee Swarm</div>
-
-            <div class="swarm-core-box">
-              <div class="core-badge">Autonomous Workforce</div>
-
-              <div class="agent-roster">
-                <div class="agent-row">
-                  <span class="agent-name"><i class="bi bi-headset" style="color: var(--accent-cyan);"></i> Triage Agent</span>
-                  <span class="agent-action">Intent Resolved</span>
-                </div>
-                <div class="agent-row" style="border-color: rgba(56, 189, 248, 0.4); background: rgba(56, 189, 248, 0.05);">
-                  <span class="agent-name"><i class="bi bi-file-earmark-text" style="color: var(--accent-cyan);"></i> Data Entry Agent</span>
-                  <span class="agent-action" style="color: var(--accent-emerald);"><i class="bi bi-check2"></i> 100% Extracted</span>
-                </div>
-                <div class="agent-row">
-                  <span class="agent-name"><i class="bi bi-braces-asterisk" style="color: var(--accent-violet);"></i> Systems Agent</span>
-                  <span class="agent-action">Executing Task...</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <!-- Connector 2 -->
-          <div class="schematic-connector">
-            <span>OPERATE</span>
-            <div class="wire-line"></div>
-            <i class="bi bi-chevron-right"></i>
-          </div>
-
-          <!-- Col 3: Business Systems -->
-          <div class="swarm-column">
-            <div class="swarm-column-label">Business Tools</div>
-
-            <div class="schematic-node">
-              <div class="node-header">
-                <span class="node-tag">SYS.01</span>
-                <span class="node-status">SYNCHRONIZED</span>
-              </div>
-              <div class="node-title">CRM & ERP Data</div>
-              <div class="node-desc">Odoo, Salesforce, HubSpot, QuickBooks</div>
-            </div>
-
-            <div class="schematic-node">
-              <div class="node-header">
-                <span class="node-tag">SYS.02</span>
-                <span class="node-status">INDEXED</span>
-              </div>
-              <div class="node-title">Cloud Infra & Docs</div>
-              <div class="node-desc">AWS, Sharepoint, Google Workspace</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="swarm-terminal-ticker">
-          <div class="ticker-content">
-            <span class="ticker-badge">SWARM STATUS: ONLINE</span>
-            <span>Last cycle: Received request via Teams, updated CRM, processed invoice in ERP, and replied to user.</span>
-          </div>
-          <div class="mono-tag" style="color: var(--text-dim);">Latency: 1.2s</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Capabilities Bento Grid -->
-  <section id="capabilities" class="v2-section">
-    <div class="v2-container">
-      <div class="section-head">
-        <span class="mono-tag section-tag">Core Competencies</span>
-        <h2 class="section-title">Engineered to Replace Operational Chaos</h2>
-        <p class="section-subtitle">We offer custom engineering services to enable your business to be highly automated, deploying an agent swarm tailored to your specific operations.</p>
-      </div>
-
-      <div class="bento-grid">
-        <!-- Bento 1: Agentic AI Swarms (Large 8-col) -->
-        <div class="bento-card col-8">
-          <div>
-            <div class="card-icon-box">
-              <i class="bi bi-robot"></i>
-            </div>
-            <h3 class="card-title">Agentic AI Swarms & Workflow Automation</h3>
-            <p class="card-desc">
-              We offer custom engineering services to enable your enterprise to be highly automated. We build and integrate an agent swarm tailored precisely to your operational workflows, seamlessly replacing repetitive manual data entry, cross-system reconciliation, and document routing. Your team stays in control while the swarm executes multi-system transactions 24/7/365 without fatigue or errors.
-            </p>
-          </div>
-        </div>
-
-        <!-- Bento 2: Odoo ERP (4-col) -->
-        <div class="bento-card col-4">
-          <div>
-            <div class="card-icon-box violet">
-              <i class="bi bi-layers-half"></i>
-            </div>
-            <h3 class="card-title">Odoo ERP Architecture & Rescues</h3>
-            <p class="card-desc">
-              Full-lifecycle Odoo ERP implementations, complex data migrations, and emergency rescue engagements. We untangle corrupted data models, custom module conflicts, and broken manufacturing workflows, setting a clean foundation for your custom agent swarms to operate on.
-            </p>
-          </div>
-        </div>
-
-        <!-- Bento 3: Enterprise EDI (6-col) -->
-        <div class="bento-card col-6">
-          <div>
-            <div class="card-icon-box emerald">
-              <i class="bi bi-arrow-left-right"></i>
-            </div>
-            <h3 class="card-title">High-Throughput EDI & Data Pipelines</h3>
-            <p class="card-desc">
-              Custom integration services for reliable data pipelines connecting your business to retail trading partners and 3PL networks. We architect the infrastructure to automate complex enterprise data exchanges directly into your core systems.
-            </p>
-          </div>
-        </div>
-
-        <!-- Bento 4: DevOps & Cloud Infrastructure (6-col) -->
-        <div class="bento-card col-6">
-          <div>
-            <div class="card-icon-box">
-              <i class="bi bi-cloud-check"></i>
-            </div>
-            <h3 class="card-title">Cloud Infrastructure & DevOps Hardening</h3>
-            <p class="card-desc">
-              Production engineering on AWS, container orchestration, and Infrastructure-as-Code. We build continuous deployment pipelines, automated disaster recovery, and high-availability database replication.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- The Engineering Guarantee & Differentiator -->
-  <section id="model" class="v2-section" style="padding-top: 0;">
-    <div class="v2-container">
-      <div class="promise-banner">
+  <!-- Hero with Subtle 3D Architectural Topology -->
+  <section class="hero">
+    <canvas id="studio-3d" aria-hidden="true"></canvas>
+    <div class="wrap">
+      <div class="hero-grid">
         <div>
-          <span class="mono-tag" style="color: var(--accent-cyan); margin-bottom: 0.5rem; display: block;">The Anti-Agency Standard</span>
-          <h2 class="promise-title">100% Senior US Engineers. Zero Account Layers.</h2>
-          <p class="promise-desc">
-            Traditional agencies pitch you with their executive team and quietly offshore your codebase to junior contractors. At SZG Labs, every architectural blueprint, data migration, and line of code is produced directly by senior practitioners who have scaled real production systems.
+          <div class="eyebrow">
+            <span class="dot"></span>
+            <span class="mono">Las Vegas &amp; Nationwide &bull; Senior Systems Engineering</span>
+          </div>
+
+          <h1>
+            Precision ERP &amp; AI<br>
+            <span class="subtle">for complex operations.</span>
+          </h1>
+
+          <p class="hero-lead">
+            SZG Labs is a boutique US engineering practice. We rescue stalled Odoo ERPs, automate retail EDI and order intake, and harden production cloud infrastructure with zero junior handoffs.
           </p>
+
+          <div class="hero-actions">
+            <a href="#" onclick="return openReview('hero');" class="btn btn-primary">Schedule 30-Min Technical Review</a>
+            <a href="#work" class="btn btn-ghost">View Selected Work</a>
+          </div>
         </div>
 
-        <div class="promise-stats">
-          <div class="stat-item">
-            <div class="stat-number">100%</div>
-            <div class="stat-label">Senior Staffed (No Juniors)</div>
+        <aside class="hero-aside" aria-label="Firm Standards">
+          <div class="aside-stat">
+            <span class="val">100% Senior US</span>
+            <span class="lbl">Direct principal engineering. No account layers.</span>
           </div>
-          <div class="stat-item">
-            <div class="stat-number">2–4 Mo</div>
-            <div class="stat-label">Typical Full ROI Payback</div>
+          <div class="aside-stat">
+            <span class="val">Fixed-Scope SOW</span>
+            <span class="lbl">Common Paper milestones in USD. Zero hourly drift.</span>
           </div>
-          <div class="stat-item">
-            <div class="stat-number">0 USD</div>
-            <div class="stat-label">Hidden Fees or Hourly Overages (Fixed SOW)</div>
+          <div class="aside-stat">
+            <span class="val">Staging First</span>
+            <span class="lbl">Every migration verified on live data copies pre-cutover.</span>
           </div>
-          <div class="stat-item">
-            <div class="stat-number">24/7</div>
-            <div class="stat-label">Autonomous Agent Uptime</div>
+        </aside>
+      </div>
+
+      <div class="trust-strip">
+        <a href="https://clutch.co/profile/szg-labs" target="_blank" rel="noopener"><strong>Clutch 5.0</strong> Verified Profile</a>
+        <a href="https://www.bbb.org/us/nv/las-vegas/profile/software-consultants/szg-labs-llc-1086-90095084" target="_blank" rel="noopener"><strong>BBB</strong> Accredited Business</a>
+        <span><strong>Las Vegas, NV</strong> On-Site &amp; US Remote</span>
+        <a href="https://github.com/szglabs" target="_blank" rel="noopener"><strong>GitHub</strong> / szglabs</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Architectural Workflow View -->
+  <section class="band" style="padding-top: 5rem; padding-bottom: 5rem;">
+    <div class="wrap">
+      <div class="arch-frame">
+        <div class="arch-bar">
+          <div class="arch-tabs" role="tablist" aria-label="System Architectures">
+            <button type="button" class="arch-tab active" data-wf="edi" role="tab" aria-selected="true">Wholesale &amp; Retail EDI</button>
+            <button type="button" class="arch-tab" data-wf="rescue" role="tab" aria-selected="false">Odoo ERP Rescue</button>
+            <button type="button" class="arch-tab" data-wf="ai" role="tab" aria-selected="false">AI Operations</button>
           </div>
+          <span class="mono" id="arch-status" style="color: var(--emerald);">Zero Manual PO Keying</span>
+        </div>
+
+        <div class="arch-stages" id="arch-stages">
+          <div class="arch-step">
+            <span class="arch-step-num">01 / INTAKE</span>
+            <h3>Retailer POs &amp; Portals</h3>
+            <p>EDI 850 purchase orders, emailed PDFs, and Shopify/B2B orders captured automatically without manual re-keying.</p>
+          </div>
+          <div class="arch-step">
+            <span class="arch-step-num">02 / CORE ERP</span>
+            <h3>Odoo Inventory &amp; Pricing</h3>
+            <p>Validates SKUs, negotiated pricing, and stock allocation across warehouses before committing sales orders.</p>
+          </div>
+          <div class="arch-step">
+            <span class="arch-step-num">03 / FULFILLMENT</span>
+            <h3>Warehouse, ASN &amp; Invoice</h3>
+            <p>Syncs picks to ShipStation or 3PLs, then transmits compliant EDI 856 ASNs and 810 invoices to prevent chargebacks.</p>
+          </div>
+        </div>
+
+        <div class="arch-foot">
+          <div>
+            <span class="tag">BENCHMARK</span>
+            <span id="arch-bench">300+ monthly retail purchase orders automated across 6 EDI trading partners.</span>
+          </div>
+          <a href="#contact" style="color: var(--ink); font-weight: 500;">Discuss your architecture -&gt;</a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 4-Step Delivery Framework -->
-  <section id="framework" class="v2-section">
-    <div class="v2-container">
-      <div class="section-head">
-        <span class="mono-tag section-tag">Execution Rigor</span>
-        <h2 class="section-title">How Engagements Actually Work</h2>
-        <p class="section-subtitle">We remove risk through milestone-gated initial builds, establishing the foundation for long-term engineering partnerships and dedicated retainers.</p>
+  <!-- Selected Work / Production Outcomes -->
+  <section id="work" class="band">
+    <div class="wrap">
+      <div class="band-header">
+        <span class="mono">01 &bull; Selected Work</span>
+        <div>
+          <h2 class="band-title">Measured outcomes in production environments.</h2>
+          <p class="band-sub">Anonymized benchmarks from live wholesale, distribution, and enterprise cloud engagements.</p>
+        </div>
       </div>
 
-      <div class="framework-timeline">
-        <div class="timeline-step">
-          <span class="step-num">PHASE 01</span>
-          <h3 class="step-title">Architectural Discovery</h3>
-          <p class="step-desc">A deep-dive technical interview to inspect your existing ERP schema, API bottlenecks, and operational pain points.</p>
+      <div class="outcomes-grid">
+        <article class="outcome-cell">
+          <span class="mono">Wholesale Distribution</span>
+          <div class="outcome-kpi">300+ / mo</div>
+          <h3 class="outcome-title">Retail EDI &amp; Odoo Modernization</h3>
+          <p class="outcome-desc">
+            Integrated 6 EDI trading partners (ANSI X12 850/855/856/810/997 via SPS Commerce and TrueCommerce), synced Shopify and ShipStation, and migrated Odoo across major releases.
+          </p>
+        </article>
+
+        <article class="outcome-cell">
+          <span class="mono">Enterprise Cloud</span>
+          <div class="outcome-kpi">$100k+ / yr</div>
+          <h3 class="outcome-title">AWS IaC &amp; Zero-Loss Data Migration</h3>
+          <p class="outcome-desc">
+            Standardized 7 AWS accounts with modular Terraform, executed a zero-data-loss migration to Snowflake, hardened IAM boundaries, and wired real-time Teams incident telemetry.
+          </p>
+        </article>
+
+        <article class="outcome-cell">
+          <span class="mono">Telecom Operations</span>
+          <div class="outcome-kpi">100% Parity</div>
+          <h3 class="outcome-title">Odoo ERP Rescue &amp; Cutover</h3>
+          <p class="outcome-desc">
+            Audited critical Accounting and HR defects blocking migration, resolved custom module conflicts in staging, and delivered full production handoff on time and on budget.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Practice Areas -->
+  <section id="practice" class="band">
+    <div class="wrap">
+      <div class="band-header">
+        <span class="mono">02 &bull; Practice Areas</span>
+        <div>
+          <h2 class="band-title">Four core disciplines. Zero generic filler.</h2>
+        </div>
+      </div>
+
+      <div class="practice-grid">
+        <div class="practice-item">
+          <span class="mono" style="color: var(--accent);">01</span>
+          <h3>Odoo ERP Rescues &amp; Upgrades</h3>
+          <p>Untangle fragile agency code, optimize slow PostgreSQL queries, restore inventory and accounting accuracy, and execute multi-version upgrades without halting warehouse operations.</p>
+          <div class="practice-tags">ODOO V14-V19 &middot; MRP &middot; ACCOUNTING &middot; STAGED CUTOVER</div>
         </div>
 
-        <div class="timeline-step">
-          <span class="step-num">PHASE 02</span>
-          <h3 class="step-title">Fixed-Scope Blueprint</h3>
-          <p class="step-desc">We deliver a clear SOW via Common Paper with unambiguous milestones, verifiable deliverables, and fixed pricing in USD.</p>
+        <div class="practice-item">
+          <span class="mono" style="color: var(--accent);">02</span>
+          <h3>High-Throughput Retail EDI</h3>
+          <p>Connect major retail trading partners, 3PL warehouses, Shopify, and ShipStation directly into your ERP. Eliminate manual PO entry and retail compliance chargebacks.</p>
+          <div class="practice-tags">ANSI X12 &middot; SPS COMMERCE &middot; TRUECOMMERCE &middot; 3PL API</div>
         </div>
 
-        <div class="timeline-step">
-          <span class="step-num">PHASE 03</span>
-          <h3 class="step-title">Build & Swarm Integration</h3>
-          <p class="step-desc">Our senior engineers write the code, deploy the agents, and conduct rigorous end-to-end integration tests in a staging sandbox.</p>
+        <div class="practice-item">
+          <span class="mono" style="color: var(--accent);">03</span>
+          <h3>Guardrailed AI Workflows</h3>
+          <p>Automate emailed PDF purchase orders, vendor bill reconciliation, and operational exception routing in Microsoft Teams or Slack with deterministic validation gates.</p>
+          <div class="practice-tags">DOCUMENT EXTRACTION &middot; HUMAN-IN-THE-LOOP &middot; AUDIT LOGS</div>
         </div>
 
-        <div class="timeline-step">
-          <span class="step-num">PHASE 04</span>
-          <h3 class="step-title">Cutover & Retainer</h3>
-          <p class="step-desc">Zero-downtime deployment and seamless transition into a dedicated monthly retainer for swarm telemetry, ongoing model tuning, and continuous workflow expansion.</p>
+        <div class="practice-item">
+          <span class="mono" style="color: var(--accent);">04</span>
+          <h3>Cloud Architecture &amp; DevOps</h3>
+          <p>Reduce recurring AWS and GCP spend, enforce Infrastructure-as-Code, automate zero-downtime deployments, and build reliable executive reporting pipelines.</p>
+          <div class="practice-tags">AWS &middot; GCP &middot; TERRAFORM &middot; KUBERNETES &middot; SNOWFLAKE</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- FAQ Section -->
-  <section id="faq" class="v2-section">
-    <div class="v2-container">
-      <div class="section-head">
-        <span class="mono-tag section-tag">Clarity</span>
-        <h2 class="section-title">Frequently Asked Questions</h2>
-      </div>
-
-      <div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 1rem;">
-        <div class="schematic-node" style="padding: 1.5rem;">
-          <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem; color: #fff;">How does Agentic AI automation compare to hiring manual data entry clerks?</h3>
-          <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">
-            A single autonomous agent pipeline built by SZG Labs operates 24/7 without human fatigue, eliminating the cost of 1 to 3 full-time data entry personnel (which typically cost 45,000 USD to 60,000 USD per year each in salary, payroll taxes, and overhead). Most clients recoup their entire project investment within 2 to 4 months of production launch.
-          </p>
-        </div>
-
-        <div class="schematic-node" style="padding: 1.5rem;">
-          <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem; color: #fff;">Do you work with existing in-house engineering teams?</h3>
-          <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">
-            Yes. We frequently embed directly alongside existing VP of Engineering or IT teams to take ownership of complex initiatives, such as an Odoo ERP migration or an AWS AI agent integration, allowing internal developers to stay focused on primary product features.
-          </p>
-        </div>
-
-        <div class="schematic-node" style="padding: 1.5rem;">
-          <h3 style="font-size: 1.1rem; margin-bottom: 0.5rem; color: #fff;">What is your billing and contracting structure?</h3>
-          <p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.6;">
-            We engage via Common Paper standardized agreements. Initial architecture builds are strictly fixed-scope and milestone-gated in USD, removing all financial risk. Post-launch, clients transition to a dedicated monthly retainer that covers ongoing telemetry, LLM prompt optimization, proactive maintenance, and fractional architecture hours for continuous workflow expansion.
-          </p>
+  <!-- Engagements / Transparent Pricing -->
+  <section id="engagements" class="band">
+    <div class="wrap">
+      <div class="band-header">
+        <span class="mono">03 &bull; Engagements</span>
+        <div>
+          <h2 class="band-title">Milestone-gated in USD. No surprise hours.</h2>
+          <p class="band-sub">Every engagement is governed by standardized Common Paper agreements and scoped directly by the engineer building the system.</p>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- Final CTA -->
-  <section class="v2-cta-section">
-    <div class="v2-container">
-      <div class="cta-box">
-        <span class="mono-tag section-tag">Take the Next Step</span>
-        <h2>Ready to Automate Your Enterprise Operations?</h2>
-        <p>Book a direct 30-minute discovery call with our Principal Architect to review your systems architecture and evaluate automation ROI.</p>
-        
-        <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
-          <a href="#" onclick="Calendly.initPopupWidget({url: 'https://calendly.com/szglabs-sales/30min'}); return false;" class="btn-v2-primary" style="padding: 0.85rem 2rem; font-size: 1.05rem;">
-            <span>Schedule Discovery Call</span>
-            <i class="bi bi-calendar-event"></i>
-          </a>
-          <a href="mailto:sales@szglabs.com" class="btn-v2-secondary" style="padding: 0.85rem 2rem; font-size: 1.05rem;">
-            <span>Contact via Email</span>
-            <i class="bi bi-envelope"></i>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="v2-footer">
-    <div class="v2-container">
-      <div class="footer-grid">
-        <div class="footer-col">
-          <div style="font-weight: 700; color: #fff; font-size: 1.1rem; margin-bottom: 0.75rem;">SZG LABS, LLC</div>
-          <div class="footer-contact-info">
-            <p>930 S 4th St, Ste 209 #6239</p>
-            <p>Las Vegas, NV 89101</p>
-            <p style="margin-top: 0.5rem;">Direct: +1 (702) 530-3654</p>
-            <p>sales@szglabs.com</p>
-          </div>
-          <div class="footer-social" style="margin-top: 1rem;">
-            <a href="https://www.linkedin.com/company/szglabs" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-            <a href="https://github.com/szglabs" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
-            <a href="https://twitter.com/share?url=https://szglabs.com&text=Discover%20expert%20engineering%20and%20enterprise%20solutions%20at%20SZG%20Labs!" target="_blank" rel="noopener" aria-label="Share on X"><i class="bi bi-twitter-x"></i></a>
-          </div>
-        </div>
-
-        <div class="footer-col">
-          <h3 class="footer-heading">Quick Links</h3>
-          <ul class="footer-links-list">
-            <li><a href="#architecture">Architecture</a></li>
-            <li><a href="#capabilities">Capabilities</a></li>
-            <li><a href="#model">Engineering Model</a></li>
-            <li><a href="#framework">Process</a></li>
-            <li><a href="#faq">FAQ</a></li>
-            <li><a href="security.html">Security</a></li>
-            <li><a href="subprocessors.html">Subprocessors</a></li>
-            <li><a href="privacy-policy.html">Privacy Policy</a></li>
-            <li><a href="terms-of-use.html">Terms of Use</a></li>
+      <div class="tiers-grid">
+        <div class="tier">
+          <span class="mono">1 Week &bull; Diagnostic</span>
+          <h3 style="font-family: var(--font-display); font-size: 1.15rem;">Forensic Health Check</h3>
+          <div class="tier-price">$1,500</div>
+          <div class="tier-note">Fixed fee &bull; Credited 100% to build</div>
+          <ul>
+            <li>Schema, module, and latency audit</li>
+            <li>Prioritized 90-day remediation roadmap</li>
+            <li>Fixed quote before committing to code</li>
           </ul>
         </div>
 
-        <div class="footer-col">
-          <h3 class="footer-heading">Service Areas</h3>
-          <ul class="footer-links-list">
-            <li><a href="las-vegas-it-consulting.html">IT & AI Consulting in Las Vegas</a></li>
-            <li><a href="los-angeles-it-consulting.html">IT & AI Consulting in Los Angeles</a></li>
-            <li><a href="seattle-it-consulting.html">IT & AI Consulting in Seattle</a></li>
-            <li><a href="phoenix-it-consulting.html">IT & AI Consulting in Phoenix</a></li>
-            <li><a href="salt-lake-city-it-consulting.html">IT & AI Consulting in Salt Lake City</a></li>
-            <li><a href="san-francisco-it-consulting.html">IT & AI Consulting in San Francisco</a></li>
-            <li><a href="austin-it-consulting.html">IT & AI Consulting in Austin</a></li>
-            <li><a href="dallas-it-consulting.html">IT & AI Consulting in Dallas</a></li>
-            <li><a href="new-york-it-consulting.html">IT & AI Consulting in NYC</a></li>
-            <li><a href="boston-it-consulting.html">IT & AI Consulting in Boston</a></li>
-            <li><a href="washington-dc-it-consulting.html">IT & AI Consulting in Washington D.C.</a></li>
-            <li><a href="atlanta-it-consulting.html">IT & AI Consulting in Atlanta</a></li>
-            <li><a href="miami-it-consulting.html">IT & AI Consulting in Miami</a></li>
-            <li><a href="reno-it-consulting.html">IT & AI Consulting in Reno</a></li>
-            <li><a href="boise-it-consulting.html">IT & AI Consulting in Boise</a></li>
-            <li><a href="greenville-it-consulting.html">IT & AI Consulting in Greenville</a></li>
-            <li><a href="el-paso-it-consulting.html">IT & AI Consulting in El Paso</a></li>
+        <div class="tier featured">
+          <span class="mono" style="color: var(--accent);">2 to 4 Weeks &bull; Focused</span>
+          <h3 style="font-family: var(--font-display); font-size: 1.15rem;">Rescue or Automation Sprint</h3>
+          <div class="tier-price">$5k - $15k</div>
+          <div class="tier-note">Fixed SOW &bull; Fast operational payback</div>
+          <ul>
+            <li>Automate emailed PDF or retail EDI POs</li>
+            <li>Fix broken ERP modules or sync drift</li>
+            <li>Verified in staging with clean cutover</li>
           </ul>
         </div>
 
-        <div class="footer-col">
-          <h3 class="footer-heading">Trust & Reviews</h3>
-          <ul class="footer-links-list">
-            <li><a href="https://www.einpresswire.com/article/948618913/szg-labs-deploys-senior-engineered-agentic-ai-swarms-to-automate-enterprise-workflows-and-modernize-erp-systems?n=2" target="_blank" rel="noopener">AP News Syndication</a></li>
-            <li><a href="https://www.einpresswire.com/report/KdlIbCiQTrl0S7zK?n=2" target="_blank" rel="noopener">Media Coverage Report</a></li>
-            <li><a href="https://clutch.co/profile/szg-labs" target="_blank" rel="noopener">Clutch Profile (5.0 Rating)</a></li>
-            <li><a href="https://www.trustpilot.com/review/szglabs.com" target="_blank" rel="noopener">Trustpilot Reviews</a></li>
-            <li><a href="https://www.bbb.org/us/nv/las-vegas/profile/software-consultants/szg-labs-llc-1086-90095084" target="_blank" rel="noopener">BBB Accredited</a></li>
-            <li><a href="https://www.g2.com/sellers/szg-labs" target="_blank" rel="noopener">G2 Profile</a></li>
-            <li><a href="https://www.goodfirms.co/company/szg-labs" target="_blank" rel="noopener">GoodFirms</a></li>
-            <li><a href="https://www.crunchbase.com/organization/szg-labs" target="_blank" rel="noopener">Crunchbase</a></li>
-            <li><a href="https://dev.to/szglabs" target="_blank" rel="noopener">DEV.to Blog</a></li>
+        <div class="tier">
+          <span class="mono">4 to 10 Weeks &bull; Full Build</span>
+          <h3 style="font-family: var(--font-display); font-size: 1.15rem;">ERP Upgrade or Platform</h3>
+          <div class="tier-price">$20k - $45k</div>
+          <div class="tier-note">Milestone-gated &bull; Fraction of agency bids</div>
+          <ul>
+            <li>Multi-version Odoo upgrade with parity</li>
+            <li>Multi-partner EDI and WMS integrations</li>
+            <li>Custom portals and AI ops automation</li>
           </ul>
         </div>
       </div>
 
-      <div class="footer-bottom">
-        &copy; 2026 SZG Labs, LLC. All rights reserved.
+      <div class="retainer-line">
+        <div>
+          <strong style="color: var(--ink); font-weight: 600;">Ongoing Principal Retainer:</strong>
+          From <span style="color: var(--accent); font-weight: 500;">$3,500/mo</span> for priority US senior engineering backup, proactive monitoring, and continuous workflow expansion. Cancelable with 30 days notice.
+        </div>
+        <a href="#contact" style="color: var(--ink); font-weight: 500;">Inquire -&gt;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quiet, High-Craft Contact -->
+  <section id="contact" class="band" style="border-bottom: none;">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div>
+          <span class="mono">04 &bull; Start a Conversation</span>
+          <h2 class="band-title" style="margin-top: 1rem;">Speak directly with a senior systems architect.</h2>
+          <p class="band-sub" style="margin-top: 1rem;">
+            Book a 30-minute technical review or send a concise note detailing your ERP, EDI, or automation goals. We respond within one business day.
+          </p>
+
+          <div style="margin-top: 2rem;">
+            <a href="#" onclick="return openReview('contact');" class="btn btn-primary">Schedule 30-Min Technical Review</a>
+          </div>
+
+          <div class="contact-meta">
+            <div>
+              <span class="mono lbl">Email</span>
+              <a href="mailto:sales@szglabs.com">sales@szglabs.com</a>
+            </div>
+            <div>
+              <span class="mono lbl">Direct Line</span>
+              <a href="tel:+17025303654">+1 (702) 530-3654</a>
+            </div>
+            <div>
+              <span class="mono lbl">Office</span>
+              <span style="color: var(--ink-secondary);">930 S 4th St, Ste 209 #6239, Las Vegas, NV 89101</span>
+            </div>
+            <div>
+              <span class="mono lbl">Coverage</span>
+              <span style="color: var(--ink-secondary);">On-Site Nevada &amp; Remote US</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <form id="v2-form" action="https://formspree.io/f/mqeyzggq" method="POST">
+            <input type="hidden" name="_subject" value="New Technical Review Inquiry - szglabs.com/v2.html">
+            <div class="field">
+              <label for="f-name">Name</label>
+              <input id="f-name" type="text" name="name" placeholder="Jane Doe" required>
+            </div>
+            <div class="field">
+              <label for="f-email">Work Email</label>
+              <input id="f-email" type="email" name="email" placeholder="jane@company.com" required>
+            </div>
+            <div class="field">
+              <label for="f-msg">System &amp; Objective</label>
+              <textarea id="f-msg" name="message" rows="4" placeholder="Briefly describe your ERP, EDI, or automation bottleneck..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Note</button>
+            <div id="v2-form-msg" class="form-msg" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Minimal Footer -->
+  <footer>
+    <div class="wrap foot-inner">
+      <span>&copy; 2026 SZG Labs, LLC &middot; Las Vegas, NV</span>
+      <div class="foot-links">
+        <a href="index.html">Main Site</a>
+        <a href="security.html">Security</a>
+        <a href="subprocessors.html">Subprocessors</a>
+        <a href="privacy-policy.html">Privacy</a>
+        <a href="terms-of-use.html">Terms</a>
       </div>
     </div>
   </footer>
 
-  <!-- Scroll to Top -->
-  <a href="#" class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">
-    <i class="bi bi-arrow-up-short"></i>
-  </a>
-
   <script>
-    // Scroll to Top
-    const scrollTopBtn = document.getElementById('scrollTopBtn');
-    window.addEventListener('scroll', () => {
-      if (window.scrollY > 400) {
-        scrollTopBtn.classList.add('visible');
+    function openReview(src) {
+      try {
+        if (typeof gtag === 'function') gtag('event', 'v2_book_review', { source: src });
+      } catch (e) {}
+      if (window.Calendly && typeof window.Calendly.initPopupWidget === 'function') {
+        window.Calendly.initPopupWidget({ url: 'https://calendly.com/szglabs-sales/30min' });
       } else {
-        scrollTopBtn.classList.remove('visible');
+        window.open('https://calendly.com/szglabs-sales/30min', '_blank', 'noopener');
+      }
+      return false;
+    }
+
+    document.addEventListener('DOMContentLoaded', function () {
+      // 1. Refined, Minimalist 3D Architectural Topology (Three.js)
+      (function initStudio3D() {
+        var canvas = document.getElementById('studio-3d');
+        var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!canvas || reduced || typeof window.THREE === 'undefined') return;
+
+        var renderer;
+        try {
+          renderer = new THREE.WebGLRenderer({ canvas: canvas, alpha: true, antialias: true });
+        } catch (e) { return; }
+
+        var scene = new THREE.Scene();
+        var camera = new THREE.PerspectiveCamera(42, 1, 0.1, 100);
+        camera.position.set(0, 0.4, 10.5);
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+
+        function resize() {
+          var p = canvas.parentElement;
+          var w = p ? p.clientWidth : window.innerWidth;
+          var h = p ? p.clientHeight : 640;
+          camera.aspect = w / Math.max(h, 1);
+          camera.updateProjectionMatrix();
+          renderer.setSize(w, h, false);
+        }
+        resize();
+        window.addEventListener('resize', resize);
+
+        var group = new THREE.Group();
+        group.position.set(3.4, 0.15, -1.6);
+        scene.add(group);
+
+        // Precision geodesic wireframe sphere
+        var ico = new THREE.IcosahedronGeometry(3.15, 2);
+        var wire = new THREE.LineSegments(
+          new THREE.EdgesGeometry(ico),
+          new THREE.LineBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.14 })
+        );
+        group.add(wire);
+
+        // Inner structural core
+        var core = new THREE.LineSegments(
+          new THREE.EdgesGeometry(new THREE.OctahedronGeometry(1.55, 0)),
+          new THREE.LineBasicMaterial({ color: 0xe2e8f0, transparent: true, opacity: 0.18 })
+        );
+        group.add(core);
+
+        // Single refined equatorial orbital ring
+        var ring = new THREE.Mesh(
+          new THREE.TorusGeometry(4.15, 0.008, 8, 128),
+          new THREE.MeshBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: 0.16 })
+        );
+        ring.rotation.x = Math.PI * 0.46;
+        ring.rotation.y = -0.22;
+        group.add(ring);
+
+        var tx = 0, ty = 0;
+        window.addEventListener('pointermove', function (e) {
+          tx = (e.clientX / window.innerWidth - 0.5) * 0.35;
+          ty = (e.clientY / window.innerHeight - 0.5) * 0.25;
+        }, { passive: true });
+
+        var active = true;
+        document.addEventListener('visibilitychange', function () { active = !document.hidden; });
+
+        var clock = new THREE.Clock();
+        (function loop() {
+          requestAnimationFrame(loop);
+          if (!active) return;
+          var t = clock.getElapsedTime();
+          wire.rotation.y = t * 0.065;
+          wire.rotation.x = Math.sin(t * 0.1) * 0.1;
+          core.rotation.y = -t * 0.11;
+          ring.rotation.z = t * 0.035;
+          group.rotation.y += (tx - group.rotation.y) * 0.035;
+          group.rotation.x += (ty - group.rotation.x) * 0.035;
+          renderer.render(scene, camera);
+        })();
+      })();
+
+      // 2. Architectural Workflow Tabs
+      var DATA = {
+        edi: {
+          status: 'Zero Manual PO Keying',
+          bench: '300+ monthly retail purchase orders automated across 6 EDI trading partners.',
+          steps: [
+            ['01 / INTAKE', 'Retailer POs & Portals', 'EDI 850 purchase orders, emailed PDFs, and Shopify/B2B orders captured automatically without manual re-keying.'],
+            ['02 / CORE ERP', 'Odoo Inventory & Pricing', 'Validates SKUs, negotiated pricing, and stock allocation across warehouses before committing sales orders.'],
+            ['03 / FULFILLMENT', 'Warehouse, ASN & Invoice', 'Syncs picks to ShipStation or 3PLs, then transmits compliant EDI 856 ASNs and 810 invoices to prevent chargebacks.']
+          ]
+        },
+        rescue: {
+          status: 'Zero-Downtime Cutover',
+          bench: 'Full multi-version Odoo upgrade and production rescue delivered with 100% data parity.',
+          steps: [
+            ['01 / AUDIT', 'Forensic Schema Review', 'Isolate broken custom modules, slow PostgreSQL views, and accounting drift stalling operations.'],
+            ['02 / STAGING', 'Clean Staging Dry-Run', 'Rebuild fragile legacy code and verify financial and inventory parity on real production data copies.'],
+            ['03 / CUTOVER', 'Zero-Downtime Go-Live', 'Execute weekend production switchover with rollback safety so shipments and close never stall.']
+          ]
+        },
+        ai: {
+          status: 'Human-Approved Guardrails',
+          bench: 'Replaces hours of daily copy-paste data entry while preserving deterministic approval control.',
+          steps: [
+            ['01 / CAPTURE', 'Email, PDFs & Bills', 'Ingest vendor invoices, customer POs, and shipping documents continuously across email and cloud storage.'],
+            ['02 / VALIDATE', 'Deterministic Guardrails', 'Cross-check quantities and pricing against ERP records; route exceptions straight to Teams or Slack.'],
+            ['03 / EXECUTE', 'Audited ERP Posting', 'Post verified records into Odoo or QuickBooks with complete audit logs and daily operational summaries.']
+          ]
+        }
+      };
+
+      var tabs = document.querySelectorAll('.arch-tab');
+      var stagesEl = document.getElementById('arch-stages');
+      var statusEl = document.getElementById('arch-status');
+      var benchEl = document.getElementById('arch-bench');
+
+      tabs.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var key = btn.getAttribute('data-wf');
+          var wf = DATA[key];
+          if (!wf) return;
+          tabs.forEach(function (b) {
+            b.classList.toggle('active', b === btn);
+            b.setAttribute('aria-selected', b === btn ? 'true' : 'false');
+          });
+          statusEl.textContent = wf.status;
+          benchEl.textContent = wf.bench;
+          var cards = stagesEl.querySelectorAll('.arch-step');
+          wf.steps.forEach(function (s, i) {
+            if (!cards[i]) return;
+            cards[i].querySelector('.arch-step-num').textContent = s[0];
+            cards[i].querySelector('h3').textContent = s[1];
+            cards[i].querySelector('p').textContent = s[2];
+          });
+        });
+      });
+
+      // 3. Minimal Formspree Submit
+      var form = document.getElementById('v2-form');
+      var msg = document.getElementById('v2-form-msg');
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var btn = form.querySelector('button[type="submit"]');
+          btn.disabled = true;
+          btn.textContent = 'Sending...';
+          fetch(form.action, {
+            method: 'POST',
+            body: new FormData(form),
+            headers: { Accept: 'application/json' }
+          }).then(function (r) {
+            if (!r.ok) throw new Error();
+            msg.textContent = 'Received. Our engineering team will respond within one business day.';
+            msg.className = 'form-msg ok';
+            form.reset();
+            try { if (typeof gtag === 'function') gtag('event', 'v2_form_submit'); } catch (ex) {}
+          }).catch(function () {
+            msg.innerHTML = 'Unable to send right now. Email <a href="mailto:sales@szglabs.com" style="text-decoration:underline;">sales@szglabs.com</a>.';
+            msg.className = 'form-msg err';
+          }).finally(function () {
+            btn.disabled = false;
+            btn.textContent = 'Send Note';
+          });
+        });
       }
     });
-    scrollTopBtn.addEventListener('click', (e) => {
-      e.preventDefault();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
-
-    // Mobile Menu Toggle
-    const mobileToggle = document.querySelector('.mobile-menu-toggle');
-    const navLinks = document.querySelector('.v2-nav-links');
-    if (mobileToggle && navLinks) {
-      mobileToggle.addEventListener('click', () => {
-        navLinks.classList.toggle('mobile-open');
-        const icon = mobileToggle.querySelector('i');
-        if (navLinks.classList.contains('mobile-open')) {
-          icon.className = 'bi bi-x-lg';
-        } else {
-          icon.className = 'bi bi-list';
-        }
-      });
-    }
   </script>
 </body>
 </html>
