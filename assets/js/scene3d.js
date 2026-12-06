@@ -400,7 +400,7 @@
           if (resp.ok) {
             trackEvent('lead_form_submit', { page: window.location.pathname });
             if (status) {
-              status.textContent = 'Received. Christopher will reply directly within 1 business day.';
+              status.textContent = 'Received. Our senior engineering team will reply within 1 business day.';
               status.className = 'form-status success';
             }
             form.reset();
@@ -410,7 +410,7 @@
         })
         .catch(function () {
           if (status) {
-            status.innerHTML = 'Could not submit online right now. Email <a href="mailto:christopher.oneal@szglabs.com" style="color: var(--accent-cyan); text-decoration: underline;">christopher.oneal@szglabs.com</a> or call (702) 530-3654.';
+            status.innerHTML = 'Could not submit online right now. Email <a href="mailto:sales@szglabs.com" style="color: var(--accent-cyan); text-decoration: underline;">sales@szglabs.com</a> or call (702) 530-3654.';
             status.className = 'form-status error';
           }
         })
